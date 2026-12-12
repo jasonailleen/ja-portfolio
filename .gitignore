@@ -1,0 +1,17 @@
+# ============================================================
+# 隱私安全防護：以下本機私密檔案與管理員報表絕對不會上傳至 GitHub
+# ============================================================
+*.xlsm
+*.xlsx
+*.db
+*.sqlite
+analytics_output.json
+personal_analytics_output.json
+admin_report.html
+personal_admin.html
+client_report.html
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
