@@ -10,6 +10,7 @@ personal_analytics_output.json
 admin_report.html
 personal_admin.html
 client_report.html
+market_data_audit.html
 __pycache__/
 *.pyc
 .venv/
