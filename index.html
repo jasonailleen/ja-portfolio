@@ -14,6 +14,14 @@
     aside {
       width: 280px; min-width: 240px; background: #0f172a; color: #e2e8f0;
       display: flex; flex-direction: column; overflow-y: auto; padding: 20px 14px;
+      transition: width 0.25s ease, min-width 0.25s ease, padding 0.25s ease;
+    }
+    body.sidebar-collapsed aside {
+      width: 0 !important;
+      min-width: 0 !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+      border: none !important;
     }
     aside h1 { font-size: 1.15rem; margin: 0 0 18px 8px; color: #fff; }
     .group-title {
@@ -32,10 +40,28 @@
       height: 52px; background: #fff; border-bottom: 1px solid #e2e8f0;
       display: flex; align-items: center; justify-content: space-between; padding: 0 20px;
     }
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .toggle-sidebar-btn {
+      background: #1e293b;
+      color: #f8fafc;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .toggle-sidebar-btn:hover { background: #334155; }
     .topbar-title { font-weight: 600; font-size: 1rem; }
     .ext-link {
       font-size: 0.85rem; color: #2563eb; text-decoration: none;
       border: 1px solid #bfdbfe; padding: 5px 10px; border-radius: 6px;
+      white-space: nowrap;
     }
     .ext-link:hover { background: #eff6ff; }
     #viewer-frame { width: 100%; height: 100%; border: none; background: #fff; }
@@ -60,78 +86,11 @@
     @media (max-width: 768px) {
       body { flex-direction: column; }
       aside { width: 100%; max-height: 36vh; }
+      body.sidebar-collapsed aside { max-height: 0 !important; }
       #md-container { padding: 18px; }
     }
-    
-aside {
-  transition: width 0.25s ease, min-width 0.25s ease, padding 0.25s ease;
-}
-
-body.sidebar-collapsed aside {
-  width: 0 !important;
-  min-width: 0 !important;
-  padding: 0 !important;
-  overflow: hidden !important;
-  border: none !important;
-}
-
-@media (max-width: 768px) {
-  body.sidebar-collapsed aside {
-    max-height: 0 !important;
-  }
-}
-
-.topbar-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.toggle-sidebar-btn {
-  background: #1e293b;
-  color: #f8fafc;
-  border: none;
-  border-radius: 6px;
-  padding: 6px 12px;
-  font-size: 13px;
-  cursor: pointer;
-  white-space: nowrap;
-}
-
-.toggle-sidebar-btn:hover {
-  background: #334155;
-}
   </style>
 </head>
-<script>
-  (function () {
-    // 預設收合左側目錄，讓報表與筆記直接滿版顯示
-    document.body.classList.add('sidebar-collapsed');
-
-    const topbar = document.querySelector('.topbar');
-    const titleEl = topbar && topbar.querySelector('.topbar-title');
-    if (!topbar || !titleEl) return;
-
-    const leftWrap = document.createElement('div');
-    leftWrap.className = 'topbar-left';
-
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'toggle-sidebar-btn';
-    btn.textContent = '☰ 展開目錄';
-
-    topbar.insertBefore(leftWrap, titleEl);
-    leftWrap.appendChild(btn);
-    leftWrap.appendChild(titleEl);
-
-    
-    btn.addEventListener('click', function () {
-      const collapsed = document.body.classList.toggle('sidebar-collapsed');
-      btn.textContent = collapsed ? '☰ 展開目錄' : '✕ 收合目錄';
-    });
-  })();
-</script>  
 <body>
   <aside>
     <h1>JA Portfolio 整合中心</h1>
@@ -209,7 +168,7 @@ body.sidebar-collapsed aside {
       btn.textContent = "📊 " + report.title;
       btn.onclick = () => openHtml(report, btn);
       htmlListEl.appendChild(btn);
-      if (idx === 0) openHtml(report, btn); // 預設先顯示原本的基金報告
+      if (idx === 0) openHtml(report, btn);
     });
 
     // 自動從 GitHub API 讀取根目錄的所有 .md 檔案
@@ -252,6 +211,42 @@ body.sidebar-collapsed aside {
     }
 
     loadMarkdownFiles();
+  </script>
+
+  <script>
+    (function () {
+      // 預設收合左側目錄，讓報表與筆記直接滿版顯示
+      document.body.classList.add('sidebar-collapsed');
+
+      const topbar = document.querySelector('.topbar');
+      const titleEl = topbar && topbar.querySelector('.topbar-title');
+      if (!topbar || !titleEl) return;
+
+      const leftWrap = document.createElement('div');
+      leftWrap.className = 'topbar-left';
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'toggle-sidebar-btn';
+      btn.textContent = '☰ 展開目錄';
+
+      topbar.insertBefore(leftWrap, titleEl);
+      leftWrap.appendChild(btn);
+      leftWrap.appendChild(titleEl);
+
+      btn.addEventListener('click', function () {
+        const collapsed = document.body.classList.toggle('sidebar-collapsed');
+        btn.textContent = collapsed ? '☰ 展開目錄' : '✕ 收合目錄';
+      });
+
+      // 點選左側目錄項目後自動收合，回到滿版閱讀
+      document.querySelector('aside').addEventListener('click', function (e) {
+        if (e.target.closest('.nav-btn')) {
+          document.body.classList.add('sidebar-collapsed');
+          btn.textContent = '☰ 展開目錄';
+        }
+      });
+    })();
   </script>
 </body>
 </html>
