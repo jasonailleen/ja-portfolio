@@ -62,8 +62,76 @@
       aside { width: 100%; max-height: 36vh; }
       #md-container { padding: 18px; }
     }
+    
+aside {
+  transition: width 0.25s ease, min-width 0.25s ease, padding 0.25s ease;
+}
+
+body.sidebar-collapsed aside {
+  width: 0 !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: none !important;
+}
+
+@media (max-width: 768px) {
+  body.sidebar-collapsed aside {
+    max-height: 0 !important;
+  }
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.toggle-sidebar-btn {
+  background: #1e293b;
+  color: #f8fafc;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.toggle-sidebar-btn:hover {
+  background: #334155;
+}
   </style>
 </head>
+<script>
+  (function () {
+    // 預設收合左側目錄，讓報表與筆記直接滿版顯示
+    document.body.classList.add('sidebar-collapsed');
+
+    const topbar = document.querySelector('.topbar');
+    const titleEl = topbar && topbar.querySelector('.topbar-title');
+    if (!topbar || !titleEl) return;
+
+    const leftWrap = document.createElement('div');
+    leftWrap.className = 'topbar-left';
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toggle-sidebar-btn';
+    btn.textContent = '☰ 展開目錄';
+
+    topbar.insertBefore(leftWrap, titleEl);
+    leftWrap.appendChild(btn);
+    leftWrap.appendChild(titleEl);
+
+    
+    btn.addEventListener('click', function () {
+      const collapsed = document.body.classList.toggle('sidebar-collapsed');
+      btn.textContent = collapsed ? '☰ 展開目錄' : '✕ 收合目錄';
+    });
+  })();
+</script>  
 <body>
   <aside>
     <h1>JA Portfolio 整合中心</h1>
