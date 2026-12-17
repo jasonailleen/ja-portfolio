@@ -1,10 +1,10 @@
-name: Cleanup Old US-China Briefings
+name: Cleanup Expired Briefings & Temp Notes
 
 on:
   schedule:
     # 每天 UTC 01:30 執行（台灣時間上午 09:30）
     - cron: '30 1 * * *'
-  workflow_dispatch: # 允許在 GitHub Actions 頁面手動按按鈕測試
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Delete briefings older than 7 days
+      - name: Delete expired briefings and temp files
         run: |
           python3 - << 'EOF'
           import datetime
@@ -24,18 +24,34 @@ jobs:
           import subprocess
           from pathlib import Path
 
-          keep_days = 3
-          pattern = re.compile(r'^(\d{4}-\d{2}-\d{2})_美中每日各三大重點早報\.md$')
-          # 以台灣時間 (UTC+8) 計算今天日期
+          DEFAULT_TMP_DAYS = 4
           tz_tw = datetime.timezone(datetime.timedelta(hours=8))
-          cutoff = datetime.datetime.now(tz_tw).date() - datetime.timedelta(days=keep_days)
+          today = datetime.datetime.now(tz_tw).date()
+
+          p_briefing = re.compile(r'^(\d{4}-\d{2}-\d{2})_美中每日各三大重點早報\.md$')
+          p_tmp_custom = re.compile(r'^tmp(\d+)d_(\d{4}-\d{2}-\d{2})_.*\.md$')
+          p_tmp_default = re.compile(r'^tmp_(\d{4}-\d{2}-\d{2})_.*\.md$')
+
+          def get_retention_rule(name: str):
+              m = p_briefing.match(name)
+              if m:
+                  return m.group(1), 7
+              m = p_tmp_custom.match(name)
+              if m:
+                  return m.group(2), int(m.group(1))
+              m = p_tmp_default.match(name)
+              if m:
+                  return m.group(1), DEFAULT_TMP_DAYS
+              return None
 
           removed = []
           for path in Path('.').rglob('*.md'):
-              m = pattern.match(path.name)
-              if not m:
+              rule = get_retention_rule(path.name)
+              if not rule:
                   continue
-              file_date = datetime.date.fromisoformat(m.group(1))
+              date_str, keep_days = rule
+              file_date = datetime.date.fromisoformat(date_str)
+              cutoff = today - datetime.timedelta(days=keep_days)
               if file_date < cutoff:
                   subprocess.run(['git', 'rm', str(path)], check=True)
                   removed.append(str(path))
@@ -43,9 +59,9 @@ jobs:
           if removed:
               subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
               subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
-              subprocess.run(['git', 'commit', '-m', f'chore: remove briefings older than {keep_days} days'], check=True)
+              subprocess.run(['git', 'commit', '-m', 'chore: remove expired briefings and temp files'], check=True)
               subprocess.run(['git', 'push'], check=True)
               print('Deleted:', removed)
           else:
-              print('No old briefings to delete.')
+              print('No expired files to delete.')
           EOF
