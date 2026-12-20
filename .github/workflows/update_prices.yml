@@ -1,0 +1,40 @@
+name: Update JA & Personal Portfolio Live Prices
+
+on:
+  schedule:
+    # 台北時間 週一至週五 10:00、12:00、14:20（台股盤中與收盤）
+    - cron: '0 2,4 * * 1-5'
+    - cron: '20 6 * * 1-5'
+    # 台北時間 週二至週六 05:30（美股收盤後更新）
+    - cron: '30 21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update public_state.json (J&A + 個人組合 -淳 + 個人組合 -岳)
+        run: python cloud/cloud_live_updater.py --state docs/public_state.json --fx-override docs/fx_overrides.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/public_state.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto update live/EOD prices (Taipei $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M'))"
+            git push
+          fi
