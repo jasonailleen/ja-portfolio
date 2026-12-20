@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_at": "2026-12-20 23:20:52",
+  "generated_at": "2026-12-20 23:27:38",
   "fx_overrides": {
     "2026-08-10": {
       "USD": 32.2,
@@ -44853,7 +44853,7 @@
   "personal": {
     "personal_chun": {
       "schema_version": "1.0",
-      "generated_at": "2026-12-20 22:47:37",
+      "generated_at": "2026-12-20 23:26:47",
       "as_of_date": "2026-12-18",
       "inception_date": "2024-08-01",
       "nav_anchor_date": "2026-12-18",
@@ -53581,7 +53581,7 @@
     },
     "personal_yue": {
       "schema_version": "1.0",
-      "generated_at": "2026-12-20 22:47:39",
+      "generated_at": "2026-12-20 23:26:49",
       "as_of_date": "2026-12-18",
       "inception_date": "2023-09-22",
       "nav_anchor_date": "2026-12-18",
