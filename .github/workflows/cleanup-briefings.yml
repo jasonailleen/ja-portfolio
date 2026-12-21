@@ -24,7 +24,7 @@ jobs:
           import subprocess
           from pathlib import Path
 
-          DEFAULT_TMP_DAYS = 3
+          DEFAULT_TMP_DAYS = 2
           tz_tw = datetime.timezone(datetime.timedelta(hours=8))
           today = datetime.datetime.now(tz_tw).date()
 
@@ -35,7 +35,7 @@ jobs:
           def get_retention_rule(name: str):
               m = p_briefing.match(name)
               if m:
-                  return m.group(1), 3
+                  return m.group(1), 2
               m = p_tmp_custom.match(name)
               if m:
                   return m.group(2), int(m.group(1))
