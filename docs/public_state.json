@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_at": "2026-12-23 17:59:59",
+  "generated_at": "2026-12-23 18:12:09",
   "fx_overrides": {
     "2026-08-12": {
       "USD": 32.24,
@@ -366,7 +366,7 @@
   "ja": {
     "portfolio_name": "J&A 主基金",
     "meta": {
-      "generated_at": "2026-12-23 14:42:10",
+      "generated_at": "2026-12-23 18:11:42",
       "as_of_date": "2026-12-22",
       "snapshot_date": "2026-12-22",
       "inception_date": "2013-07-29",
@@ -44909,6 +44909,7 @@
           "daily": {
             "base_price": 2195.0,
             "local_ret_pct": -0.022779,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.022779,
             "contrib_pct": -0.006013,
@@ -44918,6 +44919,7 @@
           "mtd": {
             "base_price": 2280.0,
             "local_ret_pct": -0.059211,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.059211,
             "contrib_pct": -0.016234,
@@ -44927,6 +44929,7 @@
           "ytd": {
             "base_price": 1550.0,
             "local_ret_pct": 0.383871,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.383871,
             "contrib_pct": 0.071551,
@@ -44947,6 +44950,7 @@
           "daily": {
             "base_price": 264.38,
             "local_ret_pct": 0.01982,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.022599,
             "contrib_pct": 0.002114,
@@ -44956,6 +44960,7 @@
           "mtd": {
             "base_price": 258.74,
             "local_ret_pct": 0.04205,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.048699,
             "contrib_pct": 0.004442,
@@ -44965,6 +44970,7 @@
           "ytd": {
             "base_price": 230.82,
             "local_ret_pct": 0.168096,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.231297,
             "contrib_pct": 0.017969,
@@ -44985,6 +44991,7 @@
           "daily": {
             "base_price": 1434.4301,
             "local_ret_pct": -0.018035,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": -0.015359,
             "contrib_pct": -0.001346,
@@ -44994,6 +45001,7 @@
           "mtd": {
             "base_price": 1316.13,
             "local_ret_pct": 0.070229,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.077058,
             "contrib_pct": 0.006175,
@@ -45003,6 +45011,7 @@
           "ytd": {
             "base_price": 1069.86,
             "local_ret_pct": 0.316584,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.387818,
             "contrib_pct": 0.024118,
@@ -45023,6 +45032,7 @@
           "daily": {
             "base_price": 93.15,
             "local_ret_pct": -0.028986,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.028986,
             "contrib_pct": -0.002223,
@@ -45032,6 +45042,7 @@
           "mtd": {
             "base_price": 96.9,
             "local_ret_pct": -0.066563,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.066563,
             "contrib_pct": -0.00531,
@@ -45041,6 +45052,7 @@
           "ytd": {
             "base_price": 65.6,
             "local_ret_pct": 0.378811,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.378811,
             "contrib_pct": 0.020458,
@@ -45061,6 +45073,7 @@
           "daily": {
             "base_price": 635.79,
             "local_ret_pct": 0.001903,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.004633,
             "contrib_pct": 0.000338,
@@ -45070,6 +45083,7 @@
           "mtd": {
             "base_price": 638.18,
             "local_ret_pct": -0.001849,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.00452,
             "contrib_pct": 0.000329,
@@ -45079,6 +45093,7 @@
           "ytd": {
             "base_price": 573.73,
             "local_ret_pct": 0.110278,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.170351,
             "contrib_pct": 0.010652,
@@ -45099,6 +45114,7 @@
           "daily": {
             "base_price": 1041.02,
             "local_ret_pct": -0.010048,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": -0.00735,
             "contrib_pct": -0.000532,
@@ -45108,6 +45124,7 @@
           "mtd": {
             "base_price": 1079.73,
             "local_ret_pct": -0.045539,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.039449,
             "contrib_pct": -0.002949,
@@ -45117,6 +45134,7 @@
           "ytd": {
             "base_price": 862.34,
             "local_ret_pct": 0.195074,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.259734,
             "contrib_pct": 0.014805,
@@ -45137,6 +45155,7 @@
           "daily": {
             "base_price": 654.8,
             "local_ret_pct": 0.006399,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.009141,
             "contrib_pct": 0.000572,
@@ -45146,6 +45165,7 @@
           "mtd": {
             "base_price": 663.77,
             "local_ret_pct": -0.007201,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.000866,
             "contrib_pct": -5.5e-05,
@@ -45155,6 +45175,7 @@
           "ytd": {
             "base_price": 570.88,
             "local_ret_pct": 0.154341,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.216797,
             "contrib_pct": 0.011259,
@@ -45175,6 +45196,7 @@
           "daily": {
             "base_price": 452.15,
             "local_ret_pct": 0.014619,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.017384,
             "contrib_pct": 0.000683,
@@ -45184,6 +45206,7 @@
           "mtd": {
             "base_price": 487.2,
             "local_ret_pct": -0.058374,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.052366,
             "contrib_pct": -0.00221,
@@ -45193,6 +45216,7 @@
           "ytd": {
             "base_price": 483.62,
             "local_ret_pct": -0.051404,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -8e-05,
             "contrib_pct": -3e-06,
@@ -45213,6 +45237,7 @@
           "daily": {
             "base_price": 282.49,
             "local_ret_pct": 0.027151,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.02995,
             "contrib_pct": 0.001074,
@@ -45222,6 +45247,7 @@
           "mtd": {
             "base_price": 295.16,
             "local_ret_pct": -0.01694,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.010667,
             "contrib_pct": -0.000398,
@@ -45231,6 +45257,7 @@
           "ytd": {
             "base_price": 313.0,
             "local_ret_pct": -0.072971,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.022814,
             "contrib_pct": -0.000863,
@@ -45251,6 +45278,7 @@
           "daily": {
             "base_price": 88.0,
             "local_ret_pct": -0.004886,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": -0.002175,
             "contrib_pct": -6.6e-05,
@@ -45260,6 +45288,7 @@
           "mtd": {
             "base_price": 83.56,
             "local_ret_pct": 0.047989,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.054677,
             "contrib_pct": 0.001559,
@@ -45269,6 +45298,7 @@
           "ytd": {
             "base_price": 62.29,
             "local_ret_pct": 0.405844,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.481908,
             "contrib_pct": 0.00978,
@@ -45289,6 +45319,7 @@
           "daily": {
             "base_price": 349.4,
             "local_ret_pct": -0.013738,
+            "is_total_return": false,
             "fx_ret_pct": 0.002606,
             "twd_ret_pct": -0.011168,
             "contrib_pct": -0.000305,
@@ -45298,6 +45329,7 @@
           "mtd": {
             "base_price": 359.2,
             "local_ret_pct": -0.040646,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.040646,
             "contrib_pct": -0.001143,
@@ -45307,6 +45339,7 @@
           "ytd": {
             "base_price": 599.0,
             "local_ret_pct": -0.424708,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.424708,
             "contrib_pct": -0.019918,
@@ -45327,6 +45360,7 @@
           "daily": {
             "base_price": 273.67,
             "local_ret_pct": 0.025797,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.028593,
             "contrib_pct": 0.000663,
@@ -45336,6 +45370,7 @@
           "mtd": {
             "base_price": 239.7,
             "local_ret_pct": 0.171172,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.178646,
             "contrib_pct": 0.003617,
@@ -45345,6 +45380,7 @@
           "ytd": {
             "base_price": 353.27,
             "local_ret_pct": -0.205339,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.162343,
             "contrib_pct": -0.004625,
@@ -45365,6 +45401,7 @@
           "daily": {
             "base_price": 353.2,
             "local_ret_pct": 0.000566,
+            "is_total_return": false,
             "fx_ret_pct": 0.002606,
             "twd_ret_pct": 0.003174,
             "contrib_pct": 6.6e-05,
@@ -45374,6 +45411,7 @@
           "mtd": {
             "base_price": 371.0,
             "local_ret_pct": -0.047439,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.047439,
             "contrib_pct": -0.001033,
@@ -45383,6 +45421,7 @@
           "ytd": {
             "base_price": 407.8,
             "local_ret_pct": -0.133399,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.133399,
             "contrib_pct": -0.003194,
@@ -45403,6 +45442,7 @@
           "daily": {
             "base_price": 461.33,
             "local_ret_pct": 0.008887,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.011636,
             "contrib_pct": 0.000194,
@@ -45412,6 +45452,7 @@
           "mtd": {
             "base_price": 462.05,
             "local_ret_pct": 0.007315,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.013743,
             "contrib_pct": 0.000228,
@@ -45421,6 +45462,7 @@
           "ytd": {
             "base_price": 494.4087,
             "local_ret_pct": -0.058613,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.007678,
             "contrib_pct": -0.00013,
@@ -45441,6 +45483,7 @@
           "daily": {
             "base_price": 355.06,
             "local_ret_pct": 0.008393,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.011141,
             "contrib_pct": 0.000173,
@@ -45450,6 +45493,7 @@
           "mtd": {
             "base_price": 365.37,
             "local_ret_pct": -0.020062,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.013809,
             "contrib_pct": -0.00022,
@@ -45459,6 +45503,7 @@
           "ytd": {
             "base_price": 303.89,
             "local_ret_pct": 0.178189,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.241936,
             "contrib_pct": 0.003056,
@@ -45479,6 +45524,7 @@
           "daily": {
             "base_price": 25.47,
             "local_ret_pct": 0.029839,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.032645,
             "contrib_pct": 0.000435,
@@ -45488,6 +45534,7 @@
           "mtd": {
             "base_price": 27.81,
             "local_ret_pct": -0.056814,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.050796,
             "contrib_pct": -0.000737,
@@ -45497,6 +45544,7 @@
           "ytd": {
             "base_price": 25.6,
             "local_ret_pct": 0.024609,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.080047,
             "contrib_pct": 0.001021,
@@ -45517,6 +45565,7 @@
           "daily": {
             "base_price": 70.74,
             "local_ret_pct": -0.005725,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": -0.003016,
             "contrib_pct": -3.9e-05,
@@ -45526,6 +45575,7 @@
           "mtd": {
             "base_price": 70.3375,
             "local_ret_pct": -3.6e-05,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.006345,
             "contrib_pct": 8.1e-05,
@@ -45535,6 +45585,7 @@
           "ytd": {
             "base_price": 83.65,
             "local_ret_pct": -0.159175,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.113682,
             "contrib_pct": -0.001639,
@@ -45555,6 +45606,7 @@
           "daily": {
             "base_price": 45.61,
             "local_ret_pct": 0.007455,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.0102,
             "contrib_pct": 0.000107,
@@ -45564,6 +45616,7 @@
           "mtd": {
             "base_price": 45.13,
             "local_ret_pct": 0.01817,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.024667,
             "contrib_pct": 0.000256,
@@ -45573,6 +45626,7 @@
           "ytd": {
             "base_price": 42.14,
             "local_ret_pct": 0.090413,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.14941,
             "contrib_pct": 0.001382,
@@ -45593,6 +45647,7 @@
           "daily": {
             "base_price": 43.4,
             "local_ret_pct": 0.027189,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.029988,
             "contrib_pct": 0.000275,
@@ -45602,6 +45657,7 @@
           "mtd": {
             "base_price": 45.01,
             "local_ret_pct": -0.009553,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.003233,
             "contrib_pct": -3.1e-05,
@@ -45611,6 +45667,7 @@
           "ytd": {
             "base_price": 76.55,
             "local_ret_pct": -0.417636,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.386126,
             "contrib_pct": -0.005945,
@@ -45631,6 +45688,7 @@
           "daily": {
             "base_price": 391.05,
             "local_ret_pct": 0.02235,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.025136,
             "contrib_pct": 0.000151,
@@ -45640,6 +45698,7 @@
           "mtd": {
             "base_price": 324.3,
             "local_ret_pct": 0.232778,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.240645,
             "contrib_pct": 0.001193,
@@ -45649,6 +45708,7 @@
           "ytd": {
             "base_price": 346.1,
             "local_ret_pct": 0.155129,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.217628,
             "contrib_pct": 0.001099,
@@ -45669,6 +45729,7 @@
           "daily": {
             "base_price": 78.1,
             "local_ret_pct": 0.012804,
+            "is_total_return": false,
             "fx_ret_pct": 0.002606,
             "twd_ret_pct": 0.015444,
             "contrib_pct": 5.7e-05,
@@ -45678,6 +45739,7 @@
           "mtd": {
             "base_price": 83.85,
             "local_ret_pct": -0.056649,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.056649,
             "contrib_pct": -0.000223,
@@ -45687,6 +45749,7 @@
           "ytd": {
             "base_price": 80.3,
             "local_ret_pct": -0.014944,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.014944,
             "contrib_pct": -5.6e-05,
@@ -45707,6 +45770,7 @@
           "daily": {
             "base_price": 44.35,
             "local_ret_pct": -0.048478,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.048478,
             "contrib_pct": -0.000129,
@@ -45716,6 +45780,7 @@
           "mtd": {
             "base_price": 47.9,
             "local_ret_pct": -0.118998,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.118998,
             "contrib_pct": -0.000341,
@@ -45725,6 +45790,7 @@
           "ytd": {
             "base_price": 40.0,
             "local_ret_pct": 0.055,
+            "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.055,
             "contrib_pct": 0.000132,
@@ -45745,6 +45811,7 @@
           "daily": {
             "base_price": 2.72,
             "local_ret_pct": -0.011029,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": -0.008335,
             "contrib_pct": -1.5e-05,
@@ -45754,6 +45821,7 @@
           "mtd": {
             "base_price": 2.86,
             "local_ret_pct": -0.059441,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": -0.053439,
             "contrib_pct": -0.0001,
@@ -45763,6 +45831,7 @@
           "ytd": {
             "base_price": 4.99,
             "local_ret_pct": -0.460922,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": -0.431755,
             "contrib_pct": -0.001353,
@@ -45783,6 +45852,7 @@
           "daily": {
             "base_price": 25.1,
             "local_ret_pct": 0.002789,
+            "is_total_return": false,
             "fx_ret_pct": 0.002725,
             "twd_ret_pct": 0.005521,
             "contrib_pct": 5e-06,
@@ -45792,6 +45862,7 @@
           "mtd": {
             "base_price": 23.35,
             "local_ret_pct": 0.077944,
+            "is_total_return": false,
             "fx_ret_pct": 0.006381,
             "twd_ret_pct": 0.084823,
             "contrib_pct": 7.1e-05,
@@ -45801,6 +45872,7 @@
           "ytd": {
             "base_price": 25.17,
             "local_ret_pct": 0.0,
+            "is_total_return": false,
             "fx_ret_pct": 0.054106,
             "twd_ret_pct": 0.054106,
             "contrib_pct": 4.7e-05,
@@ -45977,6 +46049,14 @@
         "2026": "2026 (115年)"
       },
       "live_stitched_years": [],
+      "section_xirr": {
+        "台股": 0.144,
+        "亞洲股票": -0.0468,
+        "歐美股票": 0.1407,
+        "股票型基金": 0.0126,
+        "債券型基金": -0.0122,
+        "_ALL_STOCKS": 0.1147
+      },
       "items": [
         {
           "id": "r4",
