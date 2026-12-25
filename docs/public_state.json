@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_at": "2026-12-25 17:18:29",
+  "generated_at": "2026-12-25 18:46:13",
   "fx_overrides": {
     "2026-08-14": {
       "USD": 32.03,
@@ -366,7 +366,7 @@
   "ja": {
     "portfolio_name": "J&A 主基金",
     "meta": {
-      "generated_at": "2026-12-25 16:59:27",
+      "generated_at": "2026-12-25 18:45:25",
       "as_of_date": "2026-12-24",
       "snapshot_date": "2026-12-24",
       "inception_date": "2013-07-29",
@@ -66321,7 +66321,7 @@
       ],
       "live_snapshot": null,
       "slot_id": "personal_chun",
-      "portfolio_name": "個人組合 -淳",
+      "portfolio_name": "個人組合 -C",
       "holding_attribution": {
         "as_of_date": "2026-12-24",
         "latest_usdt_fx": 33.0537,
@@ -78381,7 +78381,7 @@
       ],
       "live_snapshot": null,
       "slot_id": "personal_yue",
-      "portfolio_name": "個人組合 -岳",
+      "portfolio_name": "個人組合 -Y",
       "holding_attribution": {
         "as_of_date": "2026-12-24",
         "latest_usdt_fx": 33.0537,

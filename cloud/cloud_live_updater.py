@@ -1,8 +1,8 @@
 """JA_Portfolio_Suite v4.0 — Cloud Live & EOD Updater (GitHub Actions).
 Updates docs/public_state.json for:
   - J&A 主基金 (Normalized Unit Model)
-  - 個人組合 -淳 (Normalized Unit Model)
-  - 個人組合 -岳 (Normalized Unit Model)
+  - 個人組合 -C (Normalized Unit Model)
+  - 個人組合 -Y (Normalized Unit Model)
 Features:
   - Yahoo Finance v8 Chart JSON API (query1/query2 dual-node, zero cookie/crumb errors)
   - TWSE & TPEX OpenAPI fallback for Taiwan equities/ETFs
@@ -322,7 +322,7 @@ def update_public_state_file(state_path: Path, fx_override_path: Optional[Path] 
             }
             updated_summary["ja"] = {"live_nav": round(live_nav, 4), "usd_fx": qinfo["usd_fx"], "fx_src": qinfo["usd_fx_source"]}
 
-    # 2. Update Personal Portfolios (-淳, -岳)
+    # 2. Update Personal Portfolios (-C, -Y)
     personal = state.get("personal") or {}
     for slot_id in ("personal_chun", "personal_yue"):
         p_obj = personal.get(slot_id)
