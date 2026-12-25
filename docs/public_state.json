@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_at": "2026-12-25 12:13:23",
+  "generated_at": "2026-12-25 17:18:29",
   "fx_overrides": {
     "2026-08-14": {
       "USD": 32.03,
@@ -366,7 +366,7 @@
   "ja": {
     "portfolio_name": "J&A 主基金",
     "meta": {
-      "generated_at": "2026-12-25 12:13:06",
+      "generated_at": "2026-12-25 16:59:27",
       "as_of_date": "2026-12-24",
       "snapshot_date": "2026-12-24",
       "inception_date": "2013-07-29",
@@ -49669,12 +49669,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.343,
-          "alpha": 0.060762,
+          "beta": 1.008,
+          "beta_freq": "monthly",
+          "alpha": -0.01277,
           "tracking_error": 0.194495,
           "info_ratio": -0.061,
           "var_95": -0.016996,
+          "bmk_var_95": -0.013235,
           "cvar_95": -0.026501,
+          "bmk_cvar_95": -0.021355,
           "monthly_win_pos": 0.602484,
           "monthly_win_beat": 0.496894,
           "up_capture": 0.963,
@@ -49706,12 +49709,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.337,
-          "alpha": 0.075601,
+          "beta": 1.035,
+          "beta_freq": "monthly",
+          "alpha": -0.00909,
           "tracking_error": 0.211282,
           "info_ratio": -0.023,
           "var_95": -0.019392,
+          "bmk_var_95": -0.013794,
           "cvar_95": -0.028679,
+          "bmk_cvar_95": -0.022365,
           "monthly_win_pos": 0.616667,
           "monthly_win_beat": 0.516667,
           "up_capture": 1.031,
@@ -49743,12 +49749,15 @@
           "mdd_recovery": "2024-01-23",
           "mdd_recovery_days": 749,
           "current_dd": -0.072571,
-          "beta": 0.531,
-          "alpha": 0.048066,
+          "beta": 1.014,
+          "beta_freq": "monthly",
+          "alpha": -0.013657,
           "tracking_error": 0.194491,
           "info_ratio": -0.061,
           "var_95": -0.01944,
+          "bmk_var_95": -0.01448,
           "cvar_95": -0.028125,
+          "bmk_cvar_95": -0.021548,
           "monthly_win_pos": 0.583333,
           "monthly_win_beat": 0.55,
           "up_capture": 1.039,
@@ -49780,12 +49789,15 @@
           "mdd_recovery": "2025-08-25",
           "mdd_recovery_days": 188,
           "current_dd": -0.072571,
-          "beta": 0.664,
-          "alpha": 0.066783,
+          "beta": 1.008,
+          "beta_freq": "monthly",
+          "alpha": -0.012261,
           "tracking_error": 0.163808,
           "info_ratio": -0.064,
           "var_95": -0.017076,
+          "bmk_var_95": -0.013704,
           "cvar_95": -0.026267,
+          "bmk_cvar_95": -0.022216,
           "monthly_win_pos": 0.666667,
           "monthly_win_beat": 0.472222,
           "up_capture": 0.927,
@@ -49817,12 +49829,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.742,
-          "alpha": 0.066047,
+          "beta": 0.918,
+          "beta_freq": "weekly",
+          "alpha": 0.040691,
           "tracking_error": 0.161428,
           "info_ratio": 0.179,
           "var_95": -0.018981,
+          "bmk_var_95": -0.015833,
           "cvar_95": -0.025235,
+          "bmk_cvar_95": -0.02179,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.033,
@@ -49854,12 +49869,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.742,
-          "alpha": 0.056365,
+          "beta": 0.918,
+          "beta_freq": "weekly",
+          "alpha": 0.030527,
           "tracking_error": 0.162486,
           "info_ratio": 0.114,
           "var_95": -0.019085,
+          "bmk_var_95": -0.015921,
           "cvar_95": -0.025756,
+          "bmk_cvar_95": -0.022286,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.033,
@@ -49893,12 +49911,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.551,
-          "alpha": 0.008444,
+          "beta": 0.541,
+          "beta_freq": "monthly",
+          "alpha": 0.010138,
           "tracking_error": 0.165016,
           "info_ratio": -0.395,
           "var_95": -0.016996,
+          "bmk_var_95": -0.017719,
           "cvar_95": -0.026501,
+          "bmk_cvar_95": -0.028776,
           "monthly_win_pos": 0.602484,
           "monthly_win_beat": 0.42236,
           "up_capture": 0.589,
@@ -49930,12 +49951,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.558,
-          "alpha": 0.011089,
+          "beta": 0.554,
+          "beta_freq": "monthly",
+          "alpha": 0.011987,
           "tracking_error": 0.177986,
           "info_ratio": -0.406,
           "var_95": -0.019392,
+          "bmk_var_95": -0.019086,
           "cvar_95": -0.028679,
+          "bmk_cvar_95": -0.031214,
           "monthly_win_pos": 0.616667,
           "monthly_win_beat": 0.416667,
           "up_capture": 0.614,
@@ -49967,12 +49991,15 @@
           "mdd_recovery": "2024-01-23",
           "mdd_recovery_days": 749,
           "current_dd": -0.072571,
-          "beta": 0.556,
-          "alpha": -0.001898,
+          "beta": 0.506,
+          "beta_freq": "monthly",
+          "alpha": 0.008692,
           "tracking_error": 0.179002,
           "info_ratio": -0.537,
           "var_95": -0.01944,
+          "bmk_var_95": -0.022133,
           "cvar_95": -0.028125,
+          "bmk_cvar_95": -0.03654,
           "monthly_win_pos": 0.583333,
           "monthly_win_beat": 0.4,
           "up_capture": 0.579,
@@ -50004,12 +50031,15 @@
           "mdd_recovery": "2025-08-25",
           "mdd_recovery_days": 188,
           "current_dd": -0.072571,
-          "beta": 0.497,
-          "alpha": 0.02207,
+          "beta": 0.458,
+          "beta_freq": "monthly",
+          "alpha": 0.037665,
           "tracking_error": 0.187932,
           "info_ratio": -0.946,
           "var_95": -0.017076,
+          "bmk_var_95": -0.02665,
           "cvar_95": -0.026267,
+          "bmk_cvar_95": -0.043182,
           "monthly_win_pos": 0.666667,
           "monthly_win_beat": 0.361111,
           "up_capture": 0.52,
@@ -50041,12 +50071,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.438,
-          "alpha": -0.004038,
+          "beta": 0.443,
+          "beta_freq": "weekly",
+          "alpha": -0.005999,
           "tracking_error": 0.234635,
           "info_ratio": -0.984,
           "var_95": -0.018981,
+          "bmk_var_95": -0.037594,
           "cvar_95": -0.025235,
+          "bmk_cvar_95": -0.048571,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.416667,
           "up_capture": 0.383,
@@ -50078,12 +50111,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.438,
-          "alpha": 0.001259,
+          "beta": 0.445,
+          "beta_freq": "weekly",
+          "alpha": -0.001365,
           "tracking_error": 0.236436,
           "info_ratio": -0.886,
           "var_95": -0.019085,
+          "bmk_var_95": -0.037725,
           "cvar_95": -0.025756,
+          "bmk_cvar_95": -0.049485,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.416667,
           "up_capture": 0.383,
@@ -50117,12 +50153,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": -0.008,
-          "alpha": 0.099785,
+          "beta": 0.85,
+          "beta_freq": "monthly",
+          "alpha": -0.005179,
           "tracking_error": 0.248947,
           "info_ratio": -0.094,
           "var_95": -0.016996,
+          "bmk_var_95": -0.016239,
           "cvar_95": -0.026501,
+          "bmk_cvar_95": -0.026091,
           "monthly_win_pos": 0.602484,
           "monthly_win_beat": 0.484472,
           "up_capture": 0.873,
@@ -50154,12 +50193,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": -0.031,
-          "alpha": 0.120334,
+          "beta": 0.865,
+          "beta_freq": "monthly",
+          "alpha": 0.007934,
           "tracking_error": 0.271906,
           "info_ratio": -0.033,
           "var_95": -0.019392,
+          "bmk_var_95": -0.017141,
           "cvar_95": -0.028679,
+          "bmk_cvar_95": -0.028156,
           "monthly_win_pos": 0.616667,
           "monthly_win_beat": 0.541667,
           "up_capture": 0.939,
@@ -50191,12 +50233,15 @@
           "mdd_recovery": "2024-01-23",
           "mdd_recovery_days": 749,
           "current_dd": -0.072571,
-          "beta": 0.065,
-          "alpha": 0.107764,
+          "beta": 0.888,
+          "beta_freq": "monthly",
+          "alpha": 0.003042,
           "tracking_error": 0.260016,
           "info_ratio": -0.043,
           "var_95": -0.01944,
+          "bmk_var_95": -0.016829,
           "cvar_95": -0.028125,
+          "bmk_cvar_95": -0.025615,
           "monthly_win_pos": 0.583333,
           "monthly_win_beat": 0.533333,
           "up_capture": 0.969,
@@ -50228,12 +50273,15 @@
           "mdd_recovery": "2025-08-25",
           "mdd_recovery_days": 188,
           "current_dd": -0.072571,
-          "beta": 0.163,
-          "alpha": 0.19085,
+          "beta": 1.075,
+          "beta_freq": "monthly",
+          "alpha": 0.030956,
           "tracking_error": 0.232464,
           "info_ratio": 0.19,
           "var_95": -0.017076,
+          "bmk_var_95": -0.015167,
           "cvar_95": -0.026267,
+          "bmk_cvar_95": -0.023885,
           "monthly_win_pos": 0.666667,
           "monthly_win_beat": 0.583333,
           "up_capture": 1.089,
@@ -50265,12 +50313,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.164,
-          "alpha": 0.154805,
+          "beta": 0.963,
+          "beta_freq": "weekly",
+          "alpha": 0.066545,
           "tracking_error": 0.236505,
           "info_ratio": 0.264,
           "var_95": -0.018981,
+          "bmk_var_95": -0.015346,
           "cvar_95": -0.025235,
+          "bmk_cvar_95": -0.02236,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.437,
@@ -50302,12 +50353,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.166,
-          "alpha": 0.144071,
+          "beta": 0.975,
+          "beta_freq": "weekly",
+          "alpha": 0.039964,
           "tracking_error": 0.237986,
           "info_ratio": 0.154,
           "var_95": -0.019085,
+          "bmk_var_95": -0.0154,
           "cvar_95": -0.025756,
+          "bmk_cvar_95": -0.022944,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.437,
@@ -50341,12 +50395,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.005,
-          "alpha": 0.098327,
+          "beta": 0.939,
+          "beta_freq": "monthly",
+          "alpha": 0.017032,
           "tracking_error": 0.242922,
           "info_ratio": 0.048,
           "var_95": -0.016996,
+          "bmk_var_95": -0.015097,
           "cvar_95": -0.026501,
+          "bmk_cvar_95": -0.025032,
           "monthly_win_pos": 0.602484,
           "monthly_win_beat": 0.540373,
           "up_capture": 1.008,
@@ -50378,12 +50435,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": -0.022,
-          "alpha": 0.118609,
+          "beta": 0.944,
+          "beta_freq": "monthly",
+          "alpha": 0.025579,
           "tracking_error": 0.264115,
           "info_ratio": 0.076,
           "var_95": -0.019392,
+          "bmk_var_95": -0.015457,
           "cvar_95": -0.028679,
+          "bmk_cvar_95": -0.026447,
           "monthly_win_pos": 0.616667,
           "monthly_win_beat": 0.591667,
           "up_capture": 1.059,
@@ -50415,12 +50475,15 @@
           "mdd_recovery": "2024-01-23",
           "mdd_recovery_days": 749,
           "current_dd": -0.072571,
-          "beta": 0.064,
-          "alpha": 0.109092,
+          "beta": 1.007,
+          "beta_freq": "monthly",
+          "alpha": 0.008453,
           "tracking_error": 0.255628,
           "info_ratio": 0.036,
           "var_95": -0.01944,
+          "bmk_var_95": -0.0154,
           "cvar_95": -0.028125,
+          "bmk_cvar_95": -0.024077,
           "monthly_win_pos": 0.583333,
           "monthly_win_beat": 0.583333,
           "up_capture": 1.048,
@@ -50452,12 +50515,15 @@
           "mdd_recovery": "2025-08-25",
           "mdd_recovery_days": 188,
           "current_dd": -0.072571,
-          "beta": 0.149,
-          "alpha": 0.196217,
+          "beta": 1.18,
+          "beta_freq": "monthly",
+          "alpha": 0.035246,
           "tracking_error": 0.231734,
           "info_ratio": 0.274,
           "var_95": -0.017076,
+          "bmk_var_95": -0.014142,
           "cvar_95": -0.026267,
+          "bmk_cvar_95": -0.02283,
           "monthly_win_pos": 0.666667,
           "monthly_win_beat": 0.611111,
           "up_capture": 1.238,
@@ -50489,12 +50555,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.107,
-          "alpha": 0.162678,
+          "beta": 0.913,
+          "beta_freq": "weekly",
+          "alpha": 0.084999,
           "tracking_error": 0.247076,
           "info_ratio": 0.31,
           "var_95": -0.018981,
+          "bmk_var_95": -0.01509,
           "cvar_95": -0.025235,
+          "bmk_cvar_95": -0.02301,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.513,
@@ -50526,12 +50595,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.108,
-          "alpha": 0.153495,
+          "beta": 0.916,
+          "beta_freq": "weekly",
+          "alpha": 0.064133,
           "tracking_error": 0.248716,
           "info_ratio": 0.22,
           "var_95": -0.019085,
+          "bmk_var_95": -0.015433,
           "cvar_95": -0.025756,
+          "bmk_cvar_95": -0.02367,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.5,
           "up_capture": 1.513,
@@ -50565,12 +50637,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.046,
-          "alpha": 0.098146,
+          "beta": 0.285,
+          "beta_freq": "monthly",
+          "alpha": 0.094972,
           "tracking_error": 0.307332,
           "info_ratio": 0.278,
           "var_95": -0.016996,
+          "bmk_var_95": -0.025285,
           "cvar_95": -0.026501,
+          "bmk_cvar_95": -0.036286,
           "monthly_win_pos": 0.602484,
           "monthly_win_beat": 0.52795,
           "up_capture": 0.532,
@@ -50602,12 +50677,15 @@
           "mdd_recovery": "2024-03-04",
           "mdd_recovery_days": 1111,
           "current_dd": -0.072571,
-          "beta": 0.036,
-          "alpha": 0.116056,
+          "beta": 0.286,
+          "beta_freq": "monthly",
+          "alpha": 0.113318,
           "tracking_error": 0.327171,
           "info_ratio": 0.322,
           "var_95": -0.019392,
+          "bmk_var_95": -0.026067,
           "cvar_95": -0.028679,
+          "bmk_cvar_95": -0.037297,
           "monthly_win_pos": 0.616667,
           "monthly_win_beat": 0.525,
           "up_capture": 0.575,
@@ -50639,12 +50717,15 @@
           "mdd_recovery": "2024-01-23",
           "mdd_recovery_days": 749,
           "current_dd": -0.072571,
-          "beta": 0.054,
-          "alpha": 0.117016,
+          "beta": 0.14,
+          "beta_freq": "monthly",
+          "alpha": 0.118692,
           "tracking_error": 0.348117,
           "info_ratio": 0.389,
           "var_95": -0.01944,
+          "bmk_var_95": -0.026077,
           "cvar_95": -0.028125,
+          "bmk_cvar_95": -0.038553,
           "monthly_win_pos": 0.583333,
           "monthly_win_beat": 0.533333,
           "up_capture": 0.362,
@@ -50676,12 +50757,15 @@
           "mdd_recovery": "2025-08-25",
           "mdd_recovery_days": 188,
           "current_dd": -0.072571,
-          "beta": 0.09,
-          "alpha": 0.211463,
+          "beta": 0.069,
+          "beta_freq": "monthly",
+          "alpha": 0.213285,
           "tracking_error": 0.307739,
           "info_ratio": 0.426,
           "var_95": -0.017076,
+          "bmk_var_95": -0.022028,
           "cvar_95": -0.026267,
+          "bmk_cvar_95": -0.033635,
           "monthly_win_pos": 0.666667,
           "monthly_win_beat": 0.583333,
           "up_capture": 0.457,
@@ -50713,12 +50797,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.017,
-          "alpha": 0.176041,
+          "beta": 0.113,
+          "beta_freq": "weekly",
+          "alpha": 0.193347,
           "tracking_error": 0.277043,
           "info_ratio": 1.273,
           "var_95": -0.018981,
+          "bmk_var_95": -0.020891,
           "cvar_95": -0.025235,
+          "bmk_cvar_95": -0.024155,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.666667,
           "up_capture": 1.279,
@@ -50750,12 +50837,15 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.019,
-          "alpha": 0.168716,
+          "beta": 0.112,
+          "beta_freq": "weekly",
+          "alpha": 0.184924,
           "tracking_error": 0.278295,
           "info_ratio": 1.219,
           "var_95": -0.019085,
+          "bmk_var_95": -0.021026,
           "cvar_95": -0.025756,
+          "bmk_cvar_95": -0.024428,
           "monthly_win_pos": 0.5,
           "monthly_win_beat": 0.666667,
           "up_capture": 1.279,
@@ -51437,10 +51527,7 @@
         "weight": 0.25578,
         "last_price": 2120.0,
         "last_fx": 1.0,
-        "upl_pct": 3.8685,
-        "live_price": 2120.0,
-        "live_fx": 1.0,
-        "live_weight": 0.255125
+        "upl_pct": 3.8685
       },
       {
         "symbol": "AMZN",
@@ -51454,10 +51541,7 @@
         "weight": 0.097024,
         "last_price": 273.24,
         "last_fx": 33.04,
-        "upl_pct": 3.1647,
-        "live_price": 274.21,
-        "live_fx": 32.984,
-        "live_weight": 0.096955
+        "upl_pct": 3.1647
       },
       {
         "symbol": "ASML",
@@ -51471,10 +51555,7 @@
         "weight": 0.083713,
         "last_price": 1365.01,
         "last_fx": 33.04,
-        "upl_pct": 2.6594,
-        "live_price": 1344.54,
-        "live_fx": 32.984,
-        "live_weight": 0.082107
+        "upl_pct": 2.6594
       },
       {
         "symbol": "MSCI",
@@ -51488,10 +51569,7 @@
         "weight": 0.074003,
         "last_price": 643.56,
         "last_fx": 33.04,
-        "upl_pct": 4.2046,
-        "live_price": 654.05,
-        "live_fx": 32.984,
-        "live_weight": 0.074889
+        "upl_pct": 4.2046
       },
       {
         "symbol": "0050",
@@ -51505,10 +51583,7 @@
         "weight": 0.07372,
         "last_price": 89.25,
         "last_fx": 1.0,
-        "upl_pct": 1.3654,
-        "live_price": 89.25,
-        "live_fx": 1.0,
-        "live_weight": 0.073531
+        "upl_pct": 1.3654
       },
       {
         "symbol": "COST",
@@ -51522,10 +51597,7 @@
         "weight": 0.072984,
         "last_price": 1046.5699,
         "last_fx": 33.04,
-        "upl_pct": 1.5217,
-        "live_price": 1051.81,
-        "live_fx": 32.984,
-        "live_weight": 0.073037
+        "upl_pct": 1.5217
       },
       {
         "symbol": "MA",
@@ -51539,10 +51611,7 @@
         "weight": 0.064629,
         "last_price": 673.37,
         "last_fx": 33.04,
-        "upl_pct": 2.8469,
-        "live_price": 685.49,
-        "live_fx": 32.984,
-        "live_weight": 0.065513
+        "upl_pct": 2.8469
       },
       {
         "symbol": "MSFT",
@@ -51556,10 +51625,7 @@
         "weight": 0.040153,
         "last_price": 460.21,
         "last_fx": 33.04,
-        "upl_pct": 0.4063,
-        "live_price": 466.63,
-        "live_fx": 32.984,
-        "live_weight": 0.04054
+        "upl_pct": 0.4063
       },
       {
         "symbol": "GOOGL",
@@ -51573,10 +51639,7 @@
         "weight": 0.036889,
         "last_price": 289.42,
         "last_fx": 33.04,
-        "upl_pct": 0.0043,
-        "live_price": 292.91,
-        "live_fx": 32.984,
-        "live_weight": 0.037175
+        "upl_pct": 0.0043
       },
       {
         "symbol": "LON:SMH",
@@ -51590,10 +51653,7 @@
         "weight": 0.029187,
         "last_price": 84.91,
         "last_fx": 33.04,
-        "upl_pct": -0.1142,
-        "live_price": 86.34,
-        "live_fx": 32.984,
-        "live_weight": 0.029553
+        "upl_pct": -0.1142
       },
       {
         "symbol": "0700",
@@ -51607,10 +51667,7 @@
         "weight": 0.028107,
         "last_price": 359.0,
         "last_fx": 4.218,
-        "upl_pct": -0.1439,
-        "live_price": 359.0,
-        "live_fx": 4.214,
-        "live_weight": 0.028009
+        "upl_pct": -0.1439
       },
       {
         "symbol": "CEG",
@@ -51624,10 +51681,7 @@
         "weight": 0.023965,
         "last_price": 281.66,
         "last_fx": 33.04,
-        "upl_pct": -0.0253,
-        "live_price": 280.655,
-        "live_fx": 32.984,
-        "live_weight": 0.023778
+        "upl_pct": -0.0253
       },
       {
         "symbol": "0388",
@@ -51641,10 +51695,7 @@
         "weight": 0.021045,
         "last_price": 358.4,
         "last_fx": 4.218,
-        "upl_pct": -0.0768,
-        "live_price": 358.4,
-        "live_fx": 4.214,
-        "live_weight": 0.020971
+        "upl_pct": -0.0768
       },
       {
         "symbol": "SPGI",
@@ -51658,10 +51709,7 @@
         "weight": 0.016961,
         "last_price": 468.76,
         "last_fx": 33.04,
-        "upl_pct": -0.0007,
-        "live_price": 470.15,
-        "live_fx": 32.984,
-        "live_weight": 0.016939
+        "upl_pct": -0.0007
       },
       {
         "symbol": "TSM",
@@ -51675,10 +51723,7 @@
         "weight": 0.015341,
         "last_price": 349.85,
         "last_fx": 33.04,
-        "upl_pct": 0.5209,
-        "live_price": 348.11,
-        "live_fx": 32.984,
-        "live_weight": 0.0152
+        "upl_pct": 0.5209
       },
       {
         "symbol": "SONY",
@@ -51692,10 +51737,7 @@
         "weight": 0.013865,
         "last_price": 26.38,
         "last_fx": 33.04,
-        "upl_pct": 0.1294,
-        "live_price": 26.56,
-        "live_fx": 32.984,
-        "live_weight": 0.0139
+        "upl_pct": 0.1294
       },
       {
         "symbol": "IGLN.L",
@@ -51709,10 +51751,7 @@
         "weight": 0.012653,
         "last_price": 69.5825,
         "last_fx": 33.04,
-        "upl_pct": -0.1171,
-        "live_price": 70.5475,
-        "live_fx": 32.984,
-        "live_weight": 0.012774
+        "upl_pct": -0.1171
       },
       {
         "symbol": "LON:IUIT",
@@ -51726,10 +51765,7 @@
         "weight": 0.010499,
         "last_price": 45.35,
         "last_fx": 33.04,
-        "upl_pct": -0.0918,
-        "live_price": 45.96,
-        "live_fx": 32.984,
-        "live_weight": 0.010595
+        "upl_pct": -0.0918
       },
       {
         "symbol": "TCEHY",
@@ -51743,10 +51779,7 @@
         "weight": 0.009712,
         "last_price": 45.77,
         "last_fx": 33.04,
-        "upl_pct": -0.4014,
-        "live_price": 45.83,
-        "live_fx": 32.984,
-        "live_weight": 0.009684
+        "upl_pct": -0.4014
       },
       {
         "symbol": "AVGO",
@@ -51760,10 +51793,7 @@
         "weight": 0.006152,
         "last_price": 399.65,
         "last_fx": 33.04,
-        "upl_pct": 0.2358,
-        "live_price": 398.38,
-        "live_fx": 32.984,
-        "live_weight": 0.006106
+        "upl_pct": 0.2358
       },
       {
         "symbol": "2020",
@@ -51777,10 +51807,7 @@
         "weight": 0.003749,
         "last_price": 79.8,
         "last_fx": 4.218,
-        "upl_pct": 0.0312,
-        "live_price": 79.8,
-        "live_fx": 4.214,
-        "live_weight": 0.003736
+        "upl_pct": 0.0312
       },
       {
         "symbol": "2886",
@@ -51794,10 +51821,7 @@
         "weight": 0.002563,
         "last_price": 42.7,
         "last_fx": 1.0,
-        "upl_pct": 0.1681,
-        "live_price": 42.7,
-        "live_fx": 1.0,
-        "live_weight": 0.002556
+        "upl_pct": 0.1681
       },
       {
         "symbol": "GRAB",
@@ -51811,10 +51835,7 @@
         "weight": 0.001775,
         "last_price": 2.68,
         "last_fx": 33.04,
-        "upl_pct": -0.409,
-        "live_price": 2.75,
-        "live_fx": 32.984,
-        "live_weight": 0.001814
+        "upl_pct": -0.409
       },
       {
         "symbol": "MBGL",
@@ -51828,10 +51849,7 @@
         "weight": 0.000921,
         "last_price": 25.44,
         "last_fx": 33.04,
-        "upl_pct": 0.4009,
-        "live_price": 25.52,
-        "live_fx": 32.984,
-        "live_weight": 0.000919
+        "upl_pct": 0.4009
       }
     ],
     "unit_cash": [
@@ -51839,25 +51857,19 @@
         "currency": "HKD",
         "norm_units": 0.002146484,
         "weight": 0.002136,
-        "last_fx": 4.218,
-        "live_fx": 4.214,
-        "live_weight": 0.002129
+        "last_fx": 4.218
       },
       {
         "currency": "TWD",
         "norm_units": 0.0024745651,
         "weight": 0.000584,
-        "last_fx": 1.0,
-        "live_fx": 1.0,
-        "live_weight": 0.000582
+        "last_fx": 1.0
       },
       {
         "currency": "USD",
         "norm_units": 0.0002424696,
         "weight": 0.00189,
-        "last_fx": 33.04,
-        "live_fx": 32.984,
-        "live_weight": 0.001882
+        "last_fx": 33.04
       }
     ],
     "holding_attribution": {
@@ -51869,7 +51881,7 @@
           "base_date": "2026-12-23",
           "usd_fx": 33.09,
           "hkd_fx": 4.225,
-          "method": "estimated"
+          "method": "accounting"
         },
         "mtd": {
           "base_date": "2026-11-30",
@@ -51902,10 +51914,10 @@
             "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.026634,
-            "contrib_pct": 0.006636,
-            "price_contrib_pct": 0.006636,
+            "contrib_pct": 0.006703,
+            "price_contrib_pct": 0.006703,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 2280.0,
@@ -51946,11 +51958,11 @@
             "local_ret_pct": 0.001503,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": -1.1e-05,
+            "twd_ret_pct": -1e-05,
             "contrib_pct": -1e-06,
-            "price_contrib_pct": 0.000146,
-            "fx_contrib_pct": -0.000147,
-            "method": "estimated"
+            "price_contrib_pct": 0.000147,
+            "fx_contrib_pct": -0.000148,
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 258.74,
@@ -51992,10 +52004,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.009591,
-            "contrib_pct": 0.000795,
-            "price_contrib_pct": 0.000922,
+            "contrib_pct": 0.000803,
+            "price_contrib_pct": 0.000931,
             "fx_contrib_pct": -0.000127,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 1316.13,
@@ -52038,9 +52050,9 @@
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.000183,
             "contrib_pct": 1.4e-05,
-            "price_contrib_pct": 0.000126,
-            "fx_contrib_pct": -0.000112,
-            "method": "estimated"
+            "price_contrib_pct": 0.000127,
+            "fx_contrib_pct": -0.000113,
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 638.18,
@@ -52082,10 +52094,10 @@
             "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.025273,
-            "contrib_pct": 0.001817,
-            "price_contrib_pct": 0.001817,
+            "contrib_pct": 0.001836,
+            "price_contrib_pct": 0.001836,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 96.9,
@@ -52127,10 +52139,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": -0.002588,
-            "contrib_pct": -0.000189,
-            "price_contrib_pct": -7.9e-05,
-            "fx_contrib_pct": -0.00011,
-            "method": "estimated"
+            "contrib_pct": -0.000191,
+            "price_contrib_pct": -8e-05,
+            "fx_contrib_pct": -0.000112,
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 1079.73,
@@ -52172,10 +52184,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.003691,
-            "contrib_pct": 0.000238,
-            "price_contrib_pct": 0.000335,
-            "fx_contrib_pct": -9.8e-05,
-            "method": "estimated"
+            "contrib_pct": 0.00024,
+            "price_contrib_pct": 0.000339,
+            "fx_contrib_pct": -9.9e-05,
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 663.77,
@@ -52216,11 +52228,11 @@
             "local_ret_pct": 0.002833,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": 0.001317,
+            "twd_ret_pct": 0.001318,
             "contrib_pct": 5.3e-05,
-            "price_contrib_pct": 0.000114,
+            "price_contrib_pct": 0.000115,
             "fx_contrib_pct": -6.1e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 487.2,
@@ -52262,10 +52274,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": -0.003233,
-            "contrib_pct": -0.00012,
+            "contrib_pct": -0.000121,
             "price_contrib_pct": -6.4e-05,
             "fx_contrib_pct": -5.6e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 295.16,
@@ -52306,11 +52318,11 @@
             "local_ret_pct": 0.009151,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": 0.007627,
-            "contrib_pct": 0.000221,
-            "price_contrib_pct": 0.000265,
+            "twd_ret_pct": 0.007626,
+            "contrib_pct": 0.000223,
+            "price_contrib_pct": 0.000268,
             "fx_contrib_pct": -4.4e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 83.56,
@@ -52351,11 +52363,11 @@
             "local_ret_pct": -0.004437,
             "is_total_return": false,
             "fx_ret_pct": -0.001657,
-            "twd_ret_pct": -0.006087,
-            "contrib_pct": -0.000172,
-            "price_contrib_pct": -0.000125,
+            "twd_ret_pct": -0.006086,
+            "contrib_pct": -0.000174,
+            "price_contrib_pct": -0.000127,
             "fx_contrib_pct": -4.7e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 359.2,
@@ -52397,10 +52409,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.005091,
-            "contrib_pct": 0.000121,
-            "price_contrib_pct": 0.000158,
-            "fx_contrib_pct": -3.6e-05,
-            "method": "estimated"
+            "contrib_pct": 0.000123,
+            "price_contrib_pct": 0.000159,
+            "fx_contrib_pct": -3.7e-05,
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 239.7,
@@ -52443,9 +52455,9 @@
             "fx_ret_pct": -0.001657,
             "twd_ret_pct": 1.7e-05,
             "contrib_pct": 0.0,
-            "price_contrib_pct": 3.5e-05,
+            "price_contrib_pct": 3.6e-05,
             "fx_contrib_pct": -3.5e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 371.0,
@@ -52486,11 +52498,11 @@
             "local_ret_pct": 0.004349,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": 0.002832,
+            "twd_ret_pct": 0.002831,
             "contrib_pct": 4.8e-05,
             "price_contrib_pct": 7.4e-05,
             "fx_contrib_pct": -2.6e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 462.05,
@@ -52532,10 +52544,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.006429,
-            "contrib_pct": 9.8e-05,
-            "price_contrib_pct": 0.000121,
+            "contrib_pct": 9.9e-05,
+            "price_contrib_pct": 0.000122,
             "fx_contrib_pct": -2.3e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 365.37,
@@ -52576,11 +52588,11 @@
             "local_ret_pct": -0.000758,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": -0.002267,
+            "twd_ret_pct": -0.002268,
             "contrib_pct": -3.2e-05,
             "price_contrib_pct": -1.1e-05,
             "fx_contrib_pct": -2.1e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 27.81,
@@ -52622,10 +52634,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": -0.003337,
-            "contrib_pct": -4.2e-05,
+            "contrib_pct": -4.3e-05,
             "price_contrib_pct": -2.3e-05,
             "fx_contrib_pct": -1.9e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 70.3375,
@@ -52668,9 +52680,9 @@
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.006479,
             "contrib_pct": 6.8e-05,
-            "price_contrib_pct": 8.3e-05,
+            "price_contrib_pct": 8.4e-05,
             "fx_contrib_pct": -1.6e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 45.13,
@@ -52712,10 +52724,10 @@
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
             "twd_ret_pct": 0.031622,
-            "contrib_pct": 0.000298,
-            "price_contrib_pct": 0.000312,
+            "contrib_pct": 0.000301,
+            "price_contrib_pct": 0.000315,
             "fx_contrib_pct": -1.5e-05,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 45.01,
@@ -52756,11 +52768,11 @@
             "local_ret_pct": 0.027536,
             "is_total_return": false,
             "fx_ret_pct": -0.001511,
-            "twd_ret_pct": 0.025984,
-            "contrib_pct": 0.000156,
-            "price_contrib_pct": 0.000165,
+            "twd_ret_pct": 0.025983,
+            "contrib_pct": 0.000157,
+            "price_contrib_pct": 0.000167,
             "fx_contrib_pct": -9e-06,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 324.3,
@@ -52805,7 +52817,7 @@
             "contrib_pct": 2e-05,
             "price_contrib_pct": 2.6e-05,
             "fx_contrib_pct": -6e-06,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 83.85,
@@ -52843,14 +52855,14 @@
           "is_closed": false,
           "daily": {
             "base_price": 42.7,
-            "local_ret_pct": -0.0,
+            "local_ret_pct": 0.0,
             "is_total_return": false,
             "fx_ret_pct": 0.0,
-            "twd_ret_pct": -0.0,
+            "twd_ret_pct": 0.0,
             "contrib_pct": -0.0,
             "price_contrib_pct": -0.0,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 47.9,
@@ -52895,7 +52907,7 @@
             "contrib_pct": -2.3e-05,
             "price_contrib_pct": -2e-05,
             "fx_contrib_pct": -3e-06,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 2.86,
@@ -52940,7 +52952,7 @@
             "contrib_pct": -1e-06,
             "price_contrib_pct": 1e-06,
             "fx_contrib_pct": -1e-06,
-            "method": "estimated"
+            "method": "accounting"
           },
           "mtd": {
             "base_price": 23.35,
@@ -53082,11 +53094,11 @@
       ],
       "summary": {
         "daily": {
-          "total_contrib_pct": 0.009996,
-          "price_contrib_pct": 0.011014,
-          "fx_contrib_pct": -0.001018,
+          "total_contrib_pct": 0.010097,
+          "price_contrib_pct": 0.011124,
+          "fx_contrib_pct": -0.001027,
           "closed_count": 0,
-          "method": "estimated"
+          "method": "accounting"
         },
         "mtd": {
           "total_contrib_pct": -0.016181,
@@ -57535,34 +57547,7 @@
         }
       ]
     },
-    "live_quote": {
-      "as_of_date": "2026-12-25",
-      "updated_at": "2026-12-25 17:03:18 CST",
-      "live_nav": 4.2492,
-      "live_index": 424.9127,
-      "usd_fx": 32.984,
-      "usd_fx_source": "YahooFX",
-      "quoted_ok": 24,
-      "total_holdings": 24,
-      "period_pnl": {
-        "as_of_date": "2026-12-25",
-        "daily": {
-          "base_date": "2026-12-24",
-          "base_nav": 423.8251,
-          "return_pct": 0.002566
-        },
-        "mtd": {
-          "base_date": "2026-11-30",
-          "base_nav": 428.6218,
-          "return_pct": -0.008654
-        },
-        "ytd": {
-          "base_date": "2025-12-31",
-          "base_nav": 360.2143,
-          "return_pct": 0.179611
-        }
-      }
-    }
+    "live_quote": null
   },
   "personal": {
     "personal_chun": {
@@ -57583,10 +57568,7 @@
           "norm_units": 1.1474858713,
           "weight": 0.625661,
           "last_price": 89.25,
-          "last_fx": 1.0,
-          "live_price": 89.25,
-          "live_fx": 1.0,
-          "live_weight": 0.626155
+          "last_fx": 1.0
         },
         {
           "symbol": "VGT",
@@ -57598,10 +57580,7 @@
           "norm_units": 0.0141142174,
           "weight": 0.310404,
           "last_price": 108.91000366210938,
-          "last_fx": 33.0536994934082,
-          "live_price": 108.91,
-          "live_fx": 32.984,
-          "live_weight": 0.309995
+          "last_fx": 33.0536994934082
         },
         {
           "symbol": "SMH",
@@ -57613,10 +57592,7 @@
           "norm_units": 0.0007057109,
           "weight": 0.063935,
           "last_price": 448.6499938964844,
-          "last_fx": 33.0536994934082,
-          "live_price": 448.65,
-          "live_fx": 32.984,
-          "live_weight": 0.06385
+          "last_fx": 33.0536994934082
         }
       ],
       "unit_cash": [
@@ -57624,17 +57600,13 @@
           "currency": "TWD",
           "norm_units": 0.0,
           "weight": 0.0,
-          "last_fx": 1.0,
-          "live_fx": 1.0,
-          "live_weight": 0.0
+          "last_fx": 1.0
         },
         {
           "currency": "USD",
           "norm_units": 0.0,
           "weight": 0.0,
-          "last_fx": 33.0536994934082,
-          "live_fx": 32.984,
-          "live_weight": 0.0
+          "last_fx": 33.0536994934082
         }
       ],
       "benchmarks_config": [
@@ -66534,33 +66506,6 @@
             "method": "accounting"
           }
         }
-      },
-      "live_quote": {
-        "as_of_date": "2026-12-25",
-        "updated_at": "2026-12-25 17:03:18 CST",
-        "live_nav": 163.5587,
-        "usd_fx": 32.984,
-        "usd_fx_source": "YahooFX",
-        "quoted_ok": 3,
-        "total_holdings": 3,
-        "period_pnl": {
-          "as_of_date": "2026-12-25",
-          "daily": {
-            "base_date": "2026-12-24",
-            "base_nav": 163.688,
-            "return_pct": -0.000789
-          },
-          "mtd": {
-            "base_date": "2026-11-30",
-            "base_nav": 170.7359,
-            "return_pct": -0.042037
-          },
-          "ytd": {
-            "base_date": "2025-12-31",
-            "base_nav": 123.7996,
-            "return_pct": 0.321157
-          }
-        }
       }
     },
     "personal_yue": {
@@ -66581,10 +66526,7 @@
           "norm_units": 1.5020157118,
           "weight": 0.568606,
           "last_price": 89.25,
-          "last_fx": 1.0,
-          "live_price": 89.25,
-          "live_fx": 1.0,
-          "live_weight": 0.569123
+          "last_fx": 1.0
         },
         {
           "symbol": "VUG",
@@ -66596,10 +66538,7 @@
           "norm_units": 0.0208011408,
           "weight": 0.243746,
           "last_price": 83.58000183105469,
-          "last_fx": 33.0536994934082,
-          "live_price": 83.58,
-          "live_fx": 32.984,
-          "live_weight": 0.243454
+          "last_fx": 33.0536994934082
         },
         {
           "symbol": "VGT",
@@ -66611,10 +66550,7 @@
           "norm_units": 0.0069337136,
           "weight": 0.105872,
           "last_price": 108.91000366210938,
-          "last_fx": 33.0536994934082,
-          "live_price": 108.91,
-          "live_fx": 32.984,
-          "live_weight": 0.105745
+          "last_fx": 33.0536994934082
         },
         {
           "symbol": "SMH",
@@ -66626,10 +66562,7 @@
           "norm_units": 0.0013000713,
           "weight": 0.081776,
           "last_price": 448.6499938964844,
-          "last_fx": 33.0536994934082,
-          "live_price": 448.65,
-          "live_fx": 32.984,
-          "live_weight": 0.081677
+          "last_fx": 33.0536994934082
         }
       ],
       "unit_cash": [
@@ -66637,17 +66570,13 @@
           "currency": "TWD",
           "norm_units": 0.0,
           "weight": 0.0,
-          "last_fx": 1.0,
-          "live_fx": 1.0,
-          "live_weight": 0.0
+          "last_fx": 1.0
         },
         {
           "currency": "USD",
           "norm_units": 0.0,
           "weight": 0.0,
-          "last_fx": 33.0536994934082,
-          "live_fx": 32.984,
-          "live_weight": 0.0
+          "last_fx": 33.0536994934082
         }
       ],
       "benchmarks_config": [
@@ -78682,35 +78611,7 @@
             "method": "accounting"
           }
         }
-      },
-      "live_quote": {
-        "as_of_date": "2026-12-25",
-        "updated_at": "2026-12-25 17:03:18 CST",
-        "live_nav": 235.5462,
-        "usd_fx": 32.984,
-        "usd_fx_source": "YahooFX",
-        "quoted_ok": 4,
-        "total_holdings": 4,
-        "period_pnl": {
-          "as_of_date": "2026-12-25",
-          "daily": {
-            "base_date": "2026-12-24",
-            "base_nav": 235.7607,
-            "return_pct": -0.00091
-          },
-          "mtd": {
-            "base_date": "2026-11-30",
-            "base_nav": 241.6685,
-            "return_pct": -0.025333
-          },
-          "ytd": {
-            "base_date": "2025-12-31",
-            "base_nav": 189.4078,
-            "return_pct": 0.243593
-          }
-        }
       }
     }
-  },
-  "cloud_last_updated": "2026-12-25 17:03:18 CST"
+  }
 }
