@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0",
-  "generated_at": "2026-12-25 23:56:15",
+  "generated_at": "2026-12-26 15:17:15",
   "fx_overrides": {
     "2026-08-14": {
       "USD": 32.03,
@@ -366,7 +366,7 @@
   "ja": {
     "portfolio_name": "J&A 主基金",
     "meta": {
-      "generated_at": "2026-12-25 23:52:49",
+      "generated_at": "2026-12-26 15:16:38",
       "as_of_date": "2026-12-24",
       "snapshot_date": "2026-12-24",
       "inception_date": "2013-07-29",
@@ -49864,7 +49864,7 @@
           "current_dd": -0.072571,
           "beta": 0.918,
           "beta_freq": "weekly",
-          "alpha": 0.040691,
+          "alpha": 0.04071,
           "tracking_error": 0.161428,
           "info_ratio": 0.179,
           "var_95": -0.018981,
@@ -49904,7 +49904,7 @@
           "current_dd": -0.072571,
           "beta": 0.918,
           "beta_freq": "weekly",
-          "alpha": 0.030527,
+          "alpha": 0.030561,
           "tracking_error": 0.162486,
           "info_ratio": 0.114,
           "var_95": -0.019085,
@@ -50106,7 +50106,7 @@
           "current_dd": -0.072571,
           "beta": 0.443,
           "beta_freq": "weekly",
-          "alpha": -0.005999,
+          "alpha": -0.005946,
           "tracking_error": 0.234635,
           "info_ratio": -0.984,
           "var_95": -0.018981,
@@ -50146,7 +50146,7 @@
           "current_dd": -0.072571,
           "beta": 0.445,
           "beta_freq": "weekly",
-          "alpha": -0.001365,
+          "alpha": -0.001343,
           "tracking_error": 0.236436,
           "info_ratio": -0.886,
           "var_95": -0.019085,
@@ -50346,9 +50346,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.963,
+          "beta": 0.983,
           "beta_freq": "weekly",
-          "alpha": 0.066545,
+          "alpha": 0.064287,
           "tracking_error": 0.236505,
           "info_ratio": 0.264,
           "var_95": -0.018981,
@@ -50386,9 +50386,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.975,
+          "beta": 0.997,
           "beta_freq": "weekly",
-          "alpha": 0.039964,
+          "alpha": 0.037201,
           "tracking_error": 0.237986,
           "info_ratio": 0.154,
           "var_95": -0.019085,
@@ -50588,9 +50588,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.913,
+          "beta": 0.92,
           "beta_freq": "weekly",
-          "alpha": 0.084999,
+          "alpha": 0.084253,
           "tracking_error": 0.247076,
           "info_ratio": 0.31,
           "var_95": -0.018981,
@@ -50628,9 +50628,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.916,
+          "beta": 0.924,
           "beta_freq": "weekly",
-          "alpha": 0.064133,
+          "alpha": 0.063247,
           "tracking_error": 0.248716,
           "info_ratio": 0.22,
           "var_95": -0.019085,
@@ -50830,9 +50830,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.113,
+          "beta": 0.147,
           "beta_freq": "weekly",
-          "alpha": 0.193347,
+          "alpha": 0.199393,
           "tracking_error": 0.277043,
           "info_ratio": 1.273,
           "var_95": -0.018981,
@@ -50870,9 +50870,9 @@
           "mdd_recovery": "尚未完全修復",
           "mdd_recovery_days": null,
           "current_dd": -0.072571,
-          "beta": 0.112,
+          "beta": 0.146,
           "beta_freq": "weekly",
-          "alpha": 0.184924,
+          "alpha": 0.190784,
           "tracking_error": 0.278295,
           "info_ratio": 1.219,
           "var_95": -0.019085,
@@ -51926,7 +51926,8 @@
           "base_date": "2025-12-31",
           "usd_fx": 31.42,
           "hkd_fx": 4.218,
-          "method": "estimated"
+          "bridge_source": "ytd_bridge_2026.json (接軌日 2026-12-16)",
+          "method": "accounting"
         }
       },
       "items": [
@@ -51964,15 +51965,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 1550.0,
+            "base_price": 2.5595,
             "local_ret_pct": 0.367742,
             "is_total_return": false,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.367742,
-            "contrib_pct": 0.068771,
-            "price_contrib_pct": 0.068771,
+            "contrib_pct": 0.082016,
+            "price_contrib_pct": 0.082016,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52009,15 +52010,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 230.82,
+            "base_price": 2.3704,
             "local_ret_pct": 0.18378,
             "is_total_return": false,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.244815,
-            "contrib_pct": 0.019082,
-            "price_contrib_pct": 0.014324,
-            "fx_contrib_pct": 0.004757,
-            "method": "estimated"
+            "contrib_pct": 0.022068,
+            "price_contrib_pct": 0.016936,
+            "fx_contrib_pct": 0.005132,
+            "method": "accounting"
           }
         },
         {
@@ -52054,15 +52055,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 1069.86,
+            "base_price": 1.7333,
             "local_ret_pct": 0.275877,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.341661,
-            "contrib_pct": 0.021318,
-            "price_contrib_pct": 0.017213,
-            "fx_contrib_pct": 0.004105,
-            "method": "estimated"
+            "contrib_pct": 0.025826,
+            "price_contrib_pct": 0.021551,
+            "fx_contrib_pct": 0.004276,
+            "method": "accounting"
           }
         },
         {
@@ -52099,15 +52100,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 573.73,
+            "base_price": 3.4779,
             "local_ret_pct": 0.121712,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.179547,
-            "contrib_pct": 0.011264,
-            "price_contrib_pct": 0.007636,
-            "fx_contrib_pct": 0.003628,
-            "method": "estimated"
+            "contrib_pct": 0.013083,
+            "price_contrib_pct": 0.009058,
+            "fx_contrib_pct": 0.004025,
+            "method": "accounting"
           }
         },
         {
@@ -52144,15 +52145,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 65.6,
+            "base_price": 0.9401,
             "local_ret_pct": 0.360518,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.360518,
-            "contrib_pct": 0.019535,
-            "price_contrib_pct": 0.019535,
+            "contrib_pct": 0.022386,
+            "price_contrib_pct": 0.022386,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52189,15 +52190,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 862.34,
+            "base_price": 0.9758,
             "local_ret_pct": 0.21364,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
-            "twd_ret_pct": 0.276214,
-            "contrib_pct": 0.015796,
-            "price_contrib_pct": 0.012218,
-            "fx_contrib_pct": 0.003579,
-            "method": "estimated"
+            "twd_ret_pct": 0.276215,
+            "contrib_pct": 0.020593,
+            "price_contrib_pct": 0.016787,
+            "fx_contrib_pct": 0.003806,
+            "method": "accounting"
           }
         },
         {
@@ -52234,15 +52235,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 570.88,
+            "base_price": 2.137,
             "local_ret_pct": 0.17953,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.240346,
-            "contrib_pct": 0.012523,
-            "price_contrib_pct": 0.009354,
-            "fx_contrib_pct": 0.003169,
-            "method": "estimated"
+            "contrib_pct": 0.01436,
+            "price_contrib_pct": 0.010929,
+            "fx_contrib_pct": 0.00343,
+            "method": "accounting"
           }
         },
         {
@@ -52279,15 +52280,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 483.62,
+            "base_price": 0.2411,
             "local_ret_pct": -0.048406,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.000658,
-            "contrib_pct": 2.6e-05,
-            "price_contrib_pct": -0.001942,
-            "fx_contrib_pct": 0.001969,
-            "method": "estimated"
+            "contrib_pct": 0.001441,
+            "price_contrib_pct": -0.0013,
+            "fx_contrib_pct": 0.002741,
+            "method": "accounting"
           }
         },
         {
@@ -52324,15 +52325,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 313.0,
+            "base_price": 0.0012,
             "local_ret_pct": -0.075335,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": -0.02766,
-            "contrib_pct": -0.001049,
-            "price_contrib_pct": -0.002858,
-            "fx_contrib_pct": 0.001809,
-            "method": "estimated"
+            "contrib_pct": 0.000151,
+            "price_contrib_pct": -0.00221,
+            "fx_contrib_pct": 0.002361,
+            "method": "accounting"
           }
         },
         {
@@ -52370,14 +52371,14 @@
           },
           "ytd": {
             "base_price": 62.29,
-            "local_ret_pct": 0.36314,
-            "is_total_return": false,
+            "local_ret_pct": -0.050713,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
-            "twd_ret_pct": 0.433423,
-            "contrib_pct": 0.008825,
-            "price_contrib_pct": 0.007394,
-            "fx_contrib_pct": 0.001431,
-            "method": "estimated"
+            "twd_ret_pct": -0.001768,
+            "contrib_pct": -9.9e-05,
+            "price_contrib_pct": -0.001806,
+            "fx_contrib_pct": 0.001707,
+            "method": "accounting"
           }
         },
         {
@@ -52414,15 +52415,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 599.0,
+            "base_price": 0.3641,
             "local_ret_pct": -0.400668,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.400668,
-            "contrib_pct": -0.01879,
-            "price_contrib_pct": -0.01879,
+            "contrib_pct": -0.019271,
+            "price_contrib_pct": -0.019271,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52459,15 +52460,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 353.27,
+            "base_price": 0.1582,
             "local_ret_pct": -0.202706,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": -0.161598,
-            "contrib_pct": -0.004619,
-            "price_contrib_pct": -0.005794,
-            "fx_contrib_pct": 0.001175,
-            "method": "estimated"
+            "contrib_pct": -0.004596,
+            "price_contrib_pct": -0.00599,
+            "fx_contrib_pct": 0.001394,
+            "method": "accounting"
           }
         },
         {
@@ -52504,15 +52505,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 407.8,
+            "base_price": 0.0026,
             "local_ret_pct": -0.121138,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.121138,
-            "contrib_pct": -0.002901,
-            "price_contrib_pct": -0.002901,
+            "contrib_pct": -0.001224,
+            "price_contrib_pct": -0.001224,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52549,15 +52550,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 494.4087,
+            "base_price": 0.0698,
             "local_ret_pct": -0.051878,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": -0.002993,
-            "contrib_pct": -5.1e-05,
-            "price_contrib_pct": -0.000883,
-            "fx_contrib_pct": 0.000832,
-            "method": "estimated"
+            "contrib_pct": -0.000527,
+            "price_contrib_pct": -0.001554,
+            "fx_contrib_pct": 0.001027,
+            "method": "accounting"
           }
         },
         {
@@ -52594,15 +52595,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 303.89,
+            "base_price": 0.2346,
             "local_ret_pct": 0.151239,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.210596,
-            "contrib_pct": 0.002669,
-            "price_contrib_pct": 0.001917,
-            "fx_contrib_pct": 0.000752,
-            "method": "estimated"
+            "contrib_pct": 0.006434,
+            "price_contrib_pct": 0.005621,
+            "fx_contrib_pct": 0.000814,
+            "method": "accounting"
           }
         },
         {
@@ -52639,15 +52640,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 25.6,
+            "base_price": 0.0389,
             "local_ret_pct": 0.030469,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.083599,
-            "contrib_pct": 0.00107,
-            "price_contrib_pct": 0.00039,
-            "fx_contrib_pct": 0.00068,
-            "method": "estimated"
+            "contrib_pct": 0.001435,
+            "price_contrib_pct": 0.000675,
+            "fx_contrib_pct": 0.000761,
+            "method": "accounting"
           }
         },
         {
@@ -52685,14 +52686,14 @@
           },
           "ytd": {
             "base_price": 83.65,
-            "local_ret_pct": -0.168171,
-            "is_total_return": false,
+            "local_ret_pct": 4.047047,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
-            "twd_ret_pct": -0.125282,
-            "contrib_pct": -0.001812,
-            "price_contrib_pct": -0.002433,
-            "fx_contrib_pct": 0.00062,
-            "method": "estimated"
+            "twd_ret_pct": 4.30727,
+            "contrib_pct": 0.012246,
+            "price_contrib_pct": 0.011507,
+            "fx_contrib_pct": 0.00074,
+            "method": "accounting"
           }
         },
         {
@@ -52729,15 +52730,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 42.14,
+            "base_price": 0.0211,
             "local_ret_pct": 0.076175,
             "is_total_return": false,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.131662,
-            "contrib_pct": 0.001222,
-            "price_contrib_pct": 0.000707,
-            "fx_contrib_pct": 0.000515,
-            "method": "estimated"
+            "contrib_pct": -0.015814,
+            "price_contrib_pct": -0.016478,
+            "fx_contrib_pct": 0.000664,
+            "method": "accounting"
           }
         },
         {
@@ -52779,10 +52780,10 @@
             "is_total_return": false,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": -0.371262,
-            "contrib_pct": -0.005735,
-            "price_contrib_pct": -0.006211,
-            "fx_contrib_pct": 0.000476,
-            "method": "estimated"
+            "contrib_pct": -0.00696,
+            "price_contrib_pct": -0.007698,
+            "fx_contrib_pct": 0.000739,
+            "method": "accounting"
           }
         },
         {
@@ -52819,15 +52820,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 346.1,
+            "base_price": 0.0246,
             "local_ret_pct": 0.154724,
             "is_total_return": false,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.214261,
-            "contrib_pct": 0.001086,
-            "price_contrib_pct": 0.000784,
-            "fx_contrib_pct": 0.000302,
-            "method": "estimated"
+            "contrib_pct": 0.001253,
+            "price_contrib_pct": 0.000924,
+            "fx_contrib_pct": 0.000329,
+            "method": "accounting"
           }
         },
         {
@@ -52866,13 +52867,13 @@
           "ytd": {
             "base_price": 80.3,
             "local_ret_pct": -0.006227,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": -0.006227,
-            "contrib_pct": -2.3e-05,
-            "price_contrib_pct": -2.3e-05,
+            "contrib_pct": 0.000497,
+            "price_contrib_pct": 0.000497,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52909,15 +52910,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 40.0,
+            "base_price": 0.0942,
             "local_ret_pct": 0.0675,
-            "is_total_return": false,
+            "is_total_return": true,
             "fx_ret_pct": 0.0,
             "twd_ret_pct": 0.0675,
-            "contrib_pct": 0.000162,
-            "price_contrib_pct": 0.000162,
+            "contrib_pct": 0.000293,
+            "price_contrib_pct": 0.000293,
             "fx_contrib_pct": 0.0,
-            "method": "estimated"
+            "method": "accounting"
           }
         },
         {
@@ -52954,15 +52955,15 @@
             "method": "estimated"
           },
           "ytd": {
-            "base_price": 4.99,
+            "base_price": 0.0095,
             "local_ret_pct": -0.462926,
             "is_total_return": false,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": -0.435235,
-            "contrib_pct": -0.001368,
-            "price_contrib_pct": -0.001455,
-            "fx_contrib_pct": 8.7e-05,
-            "method": "estimated"
+            "contrib_pct": -0.001493,
+            "price_contrib_pct": -0.001616,
+            "fx_contrib_pct": 0.000124,
+            "method": "accounting"
           }
         },
         {
@@ -53000,14 +53001,14 @@
           },
           "ytd": {
             "base_price": 25.44,
-            "local_ret_pct": 0.0,
-            "is_total_return": false,
+            "local_ret_pct": -0.049031,
+            "is_total_return": true,
             "fx_ret_pct": 0.05156,
-            "twd_ret_pct": 0.05156,
-            "contrib_pct": 4.5e-05,
-            "price_contrib_pct": -0.0,
-            "fx_contrib_pct": 4.5e-05,
-            "method": "estimated"
+            "twd_ret_pct": 0.0,
+            "contrib_pct": 0.001098,
+            "price_contrib_pct": 0.001044,
+            "fx_contrib_pct": 5.4e-05,
+            "method": "accounting"
           }
         },
         {
@@ -53119,9 +53120,9 @@
             "local_ret_pct": 0.0,
             "fx_ret_pct": 0.05156,
             "twd_ret_pct": 0.05156,
-            "contrib_pct": 9.2e-05,
+            "contrib_pct": 0.000111,
             "price_contrib_pct": 0.0,
-            "fx_contrib_pct": 9.2e-05
+            "fx_contrib_pct": 0.000111
           }
         }
       ],
@@ -53141,17 +53142,17 @@
           "method": "estimated"
         },
         "ytd": {
-          "total_contrib_pct": 0.147137,
-          "price_contrib_pct": 0.117114,
-          "fx_contrib_pct": 0.030023,
+          "total_contrib_pct": 0.175309,
+          "price_contrib_pct": 0.141076,
+          "fx_contrib_pct": 0.034232,
           "closed_count": 0,
-          "method": "estimated"
+          "method": "accounting"
         }
       }
     },
     "legacy_14y_attribution": {
       "schema_version": "4.0.9-legacy-14y-public",
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-26",
       "years": [
         "2013",
         "2014",
@@ -53186,12 +53187,12 @@
       },
       "live_stitched_years": [],
       "section_xirr": {
-        "台股": 0.1438,
-        "亞洲股票": -0.0453,
-        "歐美股票": 0.1421,
+        "台股": 0.1436,
+        "亞洲股票": -0.0466,
+        "歐美股票": 0.1403,
         "股票型基金": 0.0126,
         "債券型基金": -0.0122,
-        "_ALL_STOCKS": 0.1155
+        "_ALL_STOCKS": 0.1143
       },
       "items": [
         {
@@ -53346,7 +53347,7 @@
           "ticker": "USD",
           "name": "IBKR盈透證券",
           "section": "現金與外幣匯兌",
-          "status": "已清倉",
+          "status": "持有中",
           "win_sign": 0,
           "total_share_pct": 0.0,
           "year_signs": {
@@ -53397,7 +53398,7 @@
           "section": "現金與外幣匯兌",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 0.1,
+          "total_share_pct": 0.11,
           "year_signs": {
             "2013": -1,
             "2014": 1,
@@ -53566,8 +53567,8 @@
             "2014": 0.1,
             "2015": 0.17,
             "2016": 0.53,
-            "2017": -0.53,
-            "2018": -0.58,
+            "2017": -0.54,
+            "2018": -0.59,
             "2019": 0.22,
             "2020": -0.35,
             "2021": 0.0,
@@ -53593,7 +53594,7 @@
           "section": "台股",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 33.26,
+          "total_share_pct": 33.83,
           "year_signs": {
             "2013": -1,
             "2014": 1,
@@ -53615,23 +53616,23 @@
             "2014": 0.27,
             "2015": 0.06,
             "2016": 0.41,
-            "2017": 0.51,
+            "2017": 0.52,
             "2018": -0.01,
-            "2019": 1.44,
-            "2020": 2.56,
-            "2021": 1.18,
-            "2022": -2.16,
-            "2023": 2.14,
-            "2024": 7.63,
-            "2025": 9.64,
-            "2026": 9.59
+            "2019": 1.45,
+            "2020": 2.59,
+            "2021": 1.2,
+            "2022": -2.18,
+            "2023": 2.17,
+            "2024": 7.72,
+            "2025": 9.75,
+            "2026": 9.9
           },
-          "xirr": 0.2854,
+          "xirr": 0.2844,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 36,
+          "tx_count": 38,
           "buy_cnt": 15,
           "sell_cnt": 0,
-          "div_cnt": 21,
+          "div_cnt": 23,
           "first_dt": "2013-09-18",
           "last_dt": "2026-10-30"
         },
@@ -53642,7 +53643,7 @@
           "section": "台股",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 0.71,
+          "total_share_pct": 0.66,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -53673,14 +53674,14 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.4,
-            "2026": 0.31
+            "2026": 0.26
           },
-          "xirr": 0.2854,
+          "xirr": 0.2844,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 36,
+          "tx_count": 38,
           "buy_cnt": 15,
           "sell_cnt": 0,
-          "div_cnt": 21,
+          "div_cnt": 23,
           "first_dt": "2013-09-18",
           "last_dt": "2026-10-30"
         },
@@ -53691,7 +53692,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.07,
+          "total_share_pct": -0.08,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -53740,7 +53741,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 1.46,
+          "total_share_pct": 1.48,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -53764,12 +53765,12 @@
             "2016": 0.0,
             "2017": 0.0,
             "2018": -0.14,
-            "2019": 0.84,
+            "2019": 0.85,
             "2020": 0.05,
             "2021": 0.41,
             "2022": -0.17,
-            "2023": 0.29,
-            "2024": 0.18,
+            "2023": 0.3,
+            "2024": 0.19,
             "2025": 0.0,
             "2026": 0.0
           },
@@ -53789,7 +53790,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.19,
+          "total_share_pct": -0.2,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -53817,7 +53818,7 @@
             "2020": 0.0,
             "2021": 0.0,
             "2022": -0.19,
-            "2023": -0.0,
+            "2023": -0.01,
             "2024": 0.0,
             "2025": 0.0,
             "2026": 0.0
@@ -53887,7 +53888,7 @@
           "section": "台股",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 7.17,
+          "total_share_pct": 7.3,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -53916,11 +53917,11 @@
             "2021": 0.05,
             "2022": 0.0,
             "2023": 0.12,
-            "2024": 1.96,
-            "2025": 2.23,
-            "2026": 2.68
+            "2024": 1.98,
+            "2025": 2.25,
+            "2026": 2.76
           },
-          "xirr": 0.3727,
+          "xirr": 0.3656,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 20,
           "buy_cnt": 13,
@@ -53936,7 +53937,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.29,
+          "total_share_pct": 0.3,
           "year_signs": {
             "2013": 0,
             "2014": -1,
@@ -53985,7 +53986,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.5,
+          "total_share_pct": 0.51,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -54005,7 +54006,7 @@
           "year_shares": {
             "2013": 0.0,
             "2014": 0.04,
-            "2015": 0.3,
+            "2015": 0.31,
             "2016": 0.05,
             "2017": 0.17,
             "2018": -0.05,
@@ -54052,7 +54053,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": 0.12,
+            "2013": 0.13,
             "2014": 0.15,
             "2015": 0.01,
             "2016": 0.14,
@@ -54083,7 +54084,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.53,
+          "total_share_pct": 0.54,
           "year_signs": {
             "2013": 1,
             "2014": 1,
@@ -54112,7 +54113,7 @@
             "2021": 0.0,
             "2022": 0.05,
             "2023": 0.13,
-            "2024": -0.04,
+            "2024": -0.05,
             "2025": 0.0,
             "2026": 0.0
           },
@@ -54279,7 +54280,7 @@
           "section": "台股",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.51,
+          "total_share_pct": -0.52,
           "year_signs": {
             "2013": -1,
             "2014": -1,
@@ -54297,7 +54298,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": -0.22,
+            "2013": -0.23,
             "2014": -0.09,
             "2015": -0.18,
             "2016": 0.0,
@@ -54640,7 +54641,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": 0.26,
+            "2013": 0.27,
             "2014": -0.55,
             "2015": -0.16,
             "2016": -0.05,
@@ -54740,7 +54741,7 @@
           "year_shares": {
             "2013": 0.0,
             "2014": 0.0,
-            "2015": -0.1,
+            "2015": -0.11,
             "2016": -0.03,
             "2017": 0.0,
             "2018": 0.0,
@@ -54838,7 +54839,7 @@
           "year_shares": {
             "2013": 0.0,
             "2014": 0.02,
-            "2015": -0.05,
+            "2015": -0.06,
             "2016": 0.0,
             "2017": 0.0,
             "2018": 0.0,
@@ -55092,7 +55093,7 @@
             "2021": 0.0,
             "2022": 0.0,
             "2023": 0.0,
-            "2024": 0.03,
+            "2024": 0.04,
             "2025": 0.03,
             "2026": 0.08
           },
@@ -55385,7 +55386,7 @@
             "2020": 0.0,
             "2021": 0.0,
             "2022": 0.0,
-            "2023": -0.28,
+            "2023": -0.29,
             "2024": 0.55,
             "2025": 0.0,
             "2026": 0.0
@@ -55406,7 +55407,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -1.05,
+          "total_share_pct": -1.06,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -55476,19 +55477,19 @@
             "2013": 0.0,
             "2014": 0.0,
             "2015": -0.0,
-            "2016": 0.11,
-            "2017": 1.03,
+            "2016": 0.12,
+            "2017": 1.04,
             "2018": -0.36,
-            "2019": 0.19,
+            "2019": 0.2,
             "2020": 0.46,
             "2021": -0.18,
             "2022": -0.13,
             "2023": -0.06,
-            "2024": 0.25,
-            "2025": 1.38,
-            "2026": -1.0
+            "2024": 0.26,
+            "2025": 1.4,
+            "2026": -1.04
           },
-          "xirr": 0.0378,
+          "xirr": 0.0376,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 43,
           "buy_cnt": 20,
@@ -55504,7 +55505,7 @@
           "section": "亞洲股票",
           "status": "持有中",
           "win_sign": -1,
-          "total_share_pct": -0.63,
+          "total_share_pct": -0.7,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55529,15 +55530,15 @@
             "2017": 0.0,
             "2018": -0.27,
             "2019": 0.17,
-            "2020": 0.66,
-            "2021": -0.63,
+            "2020": 0.67,
+            "2021": -0.64,
             "2022": -0.4,
             "2023": -0.18,
-            "2024": 0.97,
-            "2025": 1.89,
-            "2026": -2.85
+            "2024": 0.98,
+            "2025": 1.91,
+            "2026": -2.94
           },
-          "xirr": -0.0198,
+          "xirr": -0.0224,
           "xirr_src": "現金流重算(修正原表符號衝突)",
           "tx_count": 43,
           "buy_cnt": 20,
@@ -55553,7 +55554,7 @@
           "section": "亞洲股票",
           "status": "持有中",
           "win_sign": -1,
-          "total_share_pct": -0.14,
+          "total_share_pct": -0.19,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55584,14 +55585,14 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.05,
-            "2026": -0.19
+            "2026": -0.24
           },
-          "xirr": -0.0293,
+          "xirr": -0.0349,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 5,
+          "tx_count": 6,
           "buy_cnt": 3,
           "sell_cnt": 0,
-          "div_cnt": 2,
+          "div_cnt": 3,
           "first_dt": "2025-06-25",
           "last_dt": "2026-09-17"
         },
@@ -55602,7 +55603,7 @@
           "section": "亞洲股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 0.05,
+          "total_share_pct": 0.04,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55633,9 +55634,9 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": -0.04,
-            "2026": 0.09
+            "2026": 0.08
           },
-          "xirr": 0.1005,
+          "xirr": 0.1002,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 3,
           "buy_cnt": 2,
@@ -55651,7 +55652,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -1.48,
+          "total_share_pct": -1.5,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55677,8 +55678,8 @@
             "2018": 0.0,
             "2019": 0.0,
             "2020": 0.02,
-            "2021": -1.65,
-            "2022": 0.28,
+            "2021": -1.67,
+            "2022": 0.29,
             "2023": -0.13,
             "2024": 0.0,
             "2025": 0.0,
@@ -55700,7 +55701,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.59,
+          "total_share_pct": -0.6,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55724,10 +55725,10 @@
             "2016": 0.04,
             "2017": 0.72,
             "2018": -0.47,
-            "2019": 1.11,
+            "2019": 1.12,
             "2020": 0.21,
-            "2021": -1.79,
-            "2022": -0.35,
+            "2021": -1.81,
+            "2022": -0.36,
             "2023": -0.09,
             "2024": 0.0,
             "2025": 0.0,
@@ -55749,7 +55750,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.39,
+          "total_share_pct": 0.4,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55775,7 +55776,7 @@
             "2018": 0.42,
             "2019": 0.02,
             "2020": 0.36,
-            "2021": -0.72,
+            "2021": -0.73,
             "2022": 0.06,
             "2023": -0.03,
             "2024": 0.0,
@@ -55847,7 +55848,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.46,
+          "total_share_pct": -0.47,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -55874,7 +55875,7 @@
             "2019": 0.0,
             "2020": 0.0,
             "2021": -0.16,
-            "2022": -0.32,
+            "2022": -0.33,
             "2023": -0.17,
             "2024": 0.18,
             "2025": 0.01,
@@ -56018,7 +56019,7 @@
             "2016": 0.0,
             "2017": -0.2,
             "2018": -0.17,
-            "2019": 0.05,
+            "2019": 0.06,
             "2020": 0.0,
             "2021": 0.0,
             "2022": 0.0,
@@ -56043,7 +56044,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.7,
+          "total_share_pct": -0.71,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56067,12 +56068,12 @@
             "2016": 0.0,
             "2017": 0.0,
             "2018": -0.42,
-            "2019": 1.05,
+            "2019": 1.06,
             "2020": -0.16,
-            "2021": -1.36,
+            "2021": -1.38,
             "2022": 0.14,
-            "2023": -0.56,
-            "2024": 0.66,
+            "2023": -0.57,
+            "2024": 0.67,
             "2025": -0.05,
             "2026": 0.0
           },
@@ -56092,7 +56093,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.53,
+          "total_share_pct": -0.54,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56115,8 +56116,8 @@
             "2015": 0.0,
             "2016": 0.0,
             "2017": 0.0,
-            "2018": -0.44,
-            "2019": 0.05,
+            "2018": -0.45,
+            "2019": 0.06,
             "2020": -0.12,
             "2021": -0.02,
             "2022": 0.0,
@@ -56219,7 +56220,7 @@
             "2021": -0.11,
             "2022": -0.29,
             "2023": -0.39,
-            "2024": 0.34,
+            "2024": 0.35,
             "2025": -0.06,
             "2026": 0.0
           },
@@ -56288,7 +56289,7 @@
           "section": "亞洲股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.11,
+          "total_share_pct": -0.12,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56310,7 +56311,7 @@
             "2014": 0.0,
             "2015": 0.0,
             "2016": 0.0,
-            "2017": 0.04,
+            "2017": 0.05,
             "2018": -0.02,
             "2019": 0.01,
             "2020": -0.15,
@@ -56337,7 +56338,7 @@
           "section": "亞洲股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 0.19,
+          "total_share_pct": 0.18,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56368,16 +56369,16 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.08,
-            "2026": 0.11
+            "2026": 0.1
           },
-          "xirr": 0.0568,
+          "xirr": 0.0666,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 7,
+          "tx_count": 9,
           "buy_cnt": 5,
           "sell_cnt": 0,
-          "div_cnt": 2,
+          "div_cnt": 4,
           "first_dt": "2025-02-07",
-          "last_dt": "2026-02-26"
+          "last_dt": "2026-12-15"
         },
         {
           "id": "r73",
@@ -56419,7 +56420,7 @@
             "2025": 0.0,
             "2026": -0.2
           },
-          "xirr": -0.2959,
+          "xirr": -0.2772,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 2,
           "buy_cnt": 2,
@@ -56631,7 +56632,7 @@
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 13.47,
+          "total_share_pct": 13.24,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56654,22 +56655,22 @@
             "2015": 0.0,
             "2016": 0.0,
             "2017": 0.26,
-            "2018": 0.48,
-            "2019": 2.56,
-            "2020": 3.64,
-            "2021": 3.72,
-            "2022": -1.76,
-            "2023": 2.17,
-            "2024": 1.44,
-            "2025": -0.94,
-            "2026": 1.9
+            "2018": 0.49,
+            "2019": 2.59,
+            "2020": 3.68,
+            "2021": 3.76,
+            "2022": -1.78,
+            "2023": 2.19,
+            "2024": 1.46,
+            "2025": -0.95,
+            "2026": 1.55
           },
-          "xirr": 0.25,
+          "xirr": 0.2476,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 31,
+          "tx_count": 32,
           "buy_cnt": 7,
           "sell_cnt": 9,
-          "div_cnt": 15,
+          "div_cnt": 16,
           "first_dt": "2017-06-09",
           "last_dt": "2026-09-03"
         },
@@ -56680,7 +56681,7 @@
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 10.84,
+          "total_share_pct": 11.02,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56702,18 +56703,18 @@
             "2014": 0.0,
             "2015": 0.0,
             "2016": 0.0,
-            "2017": 0.25,
+            "2017": 0.26,
             "2018": 0.19,
-            "2019": 0.86,
-            "2020": 3.24,
+            "2019": 0.87,
+            "2020": 3.27,
             "2021": 0.09,
-            "2022": -3.64,
-            "2023": 3.67,
-            "2024": 4.21,
+            "2022": -3.68,
+            "2023": 3.71,
+            "2024": 4.26,
             "2025": 0.26,
-            "2026": 1.71
+            "2026": 1.79
           },
-          "xirr": 0.1708,
+          "xirr": 0.1724,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 18,
           "buy_cnt": 12,
@@ -56729,7 +56730,7 @@
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 9.6,
+          "total_share_pct": 9.33,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -56752,22 +56753,22 @@
             "2015": 0.11,
             "2016": 0.02,
             "2017": 0.3,
-            "2018": 0.69,
-            "2019": 2.04,
+            "2018": 0.7,
+            "2019": 2.06,
             "2020": 0.71,
             "2021": -0.01,
             "2022": 0.35,
-            "2023": 1.18,
-            "2024": 1.84,
+            "2023": 1.2,
+            "2024": 1.86,
             "2025": 0.46,
-            "2026": 1.87
+            "2026": 1.51
           },
-          "xirr": 0.2004,
+          "xirr": 0.1993,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 32,
+          "tx_count": 33,
           "buy_cnt": 13,
           "sell_cnt": 5,
-          "div_cnt": 14,
+          "div_cnt": 15,
           "first_dt": "2014-09-10",
           "last_dt": "2026-08-17"
         },
@@ -56778,7 +56779,7 @@
           "section": "歐美股票",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 1.61,
+          "total_share_pct": 1.63,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56802,7 +56803,7 @@
             "2016": 0.0,
             "2017": 0.16,
             "2018": 0.07,
-            "2019": 1.31,
+            "2019": 1.32,
             "2020": 0.22,
             "2021": -0.15,
             "2022": 0.0,
@@ -56827,7 +56828,7 @@
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 2.29,
+          "total_share_pct": 2.16,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56851,16 +56852,16 @@
             "2016": 0.0,
             "2017": 0.0,
             "2018": 0.0,
-            "2019": 0.55,
-            "2020": 0.33,
-            "2021": 0.98,
-            "2022": -0.83,
-            "2023": 0.95,
-            "2024": 0.25,
-            "2025": 0.13,
-            "2026": -0.09
+            "2019": 0.56,
+            "2020": 0.34,
+            "2021": 0.99,
+            "2022": -0.84,
+            "2023": 0.97,
+            "2024": 0.26,
+            "2025": 0.14,
+            "2026": -0.25
           },
-          "xirr": 0.1263,
+          "xirr": 0.1226,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 20,
           "buy_cnt": 11,
@@ -56871,12 +56872,61 @@
         },
         {
           "id": "r89",
+          "ticker": "MBGL",
+          "name": "Mobility",
+          "section": "歐美股票",
+          "status": "持有中",
+          "win_sign": 1,
+          "total_share_pct": 0.04,
+          "year_signs": {
+            "2013": 0,
+            "2014": 0,
+            "2015": 0,
+            "2016": 0,
+            "2017": 0,
+            "2018": 0,
+            "2019": 0,
+            "2020": 0,
+            "2021": 0,
+            "2022": 0,
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 1
+          },
+          "year_shares": {
+            "2013": 0.0,
+            "2014": 0.0,
+            "2015": 0.0,
+            "2016": 0.0,
+            "2017": 0.0,
+            "2018": 0.0,
+            "2019": 0.0,
+            "2020": 0.0,
+            "2021": 0.0,
+            "2022": 0.0,
+            "2023": 0.0,
+            "2024": 0.0,
+            "2025": 0.0,
+            "2026": 0.04
+          },
+          "xirr": null,
+          "xirr_src": "",
+          "tx_count": 0,
+          "buy_cnt": 0,
+          "sell_cnt": 0,
+          "div_cnt": 0,
+          "first_dt": "",
+          "last_dt": ""
+        },
+        {
+          "id": "r90",
           "ticker": "AVGO",
           "name": "博通",
           "section": "歐美股票",
           "status": "持有中",
-          "win_sign": -1,
-          "total_share_pct": -0.0,
+          "win_sign": 1,
+          "total_share_pct": 0.07,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -56891,7 +56941,7 @@
             "2023": 0,
             "2024": 0,
             "2025": 1,
-            "2026": -1
+            "2026": 1
           },
           "year_shares": {
             "2013": 0.0,
@@ -56907,9 +56957,9 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.02,
-            "2026": -0.02
+            "2026": 0.05
           },
-          "xirr": -0.0008,
+          "xirr": 0.0808,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 1,
           "buy_cnt": 1,
@@ -56919,13 +56969,13 @@
           "last_dt": "2025-12-24"
         },
         {
-          "id": "r90",
+          "id": "r91",
           "ticker": "META",
           "name": "FaceBook",
           "section": "歐美股票",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 2.68,
+          "total_share_pct": 2.71,
           "year_signs": {
             "2013": 1,
             "2014": 1,
@@ -56947,15 +56997,15 @@
             "2014": 0.11,
             "2015": 0.29,
             "2016": 0.09,
-            "2017": 0.56,
-            "2018": -0.48,
+            "2017": 0.57,
+            "2018": -0.49,
             "2019": 0.56,
             "2020": 0.16,
             "2021": 0.2,
-            "2022": -0.61,
-            "2023": 0.76,
-            "2024": 0.88,
-            "2025": 0.14,
+            "2022": -0.62,
+            "2023": 0.77,
+            "2024": 0.89,
+            "2025": 0.15,
             "2026": 0.0
           },
           "xirr": 0.1981,
@@ -56968,13 +57018,13 @@
           "last_dt": "2025-12-09"
         },
         {
-          "id": "r91",
+          "id": "r92",
           "ticker": "LON:IUIT",
           "name": "S&P科技ETF",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 3.33,
+          "total_share_pct": 3.36,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57000,12 +57050,12 @@
             "2018": 0.0,
             "2019": 0.0,
             "2020": 0.04,
-            "2021": 0.52,
+            "2021": 0.53,
             "2022": -0.71,
-            "2023": 1.29,
-            "2024": 1.52,
-            "2025": 0.94,
-            "2026": -0.28
+            "2023": 1.31,
+            "2024": 1.53,
+            "2025": 0.95,
+            "2026": -0.29
           },
           "xirr": 0.2001,
           "xirr_src": "流水帳官方XIRR",
@@ -57017,7 +57067,7 @@
           "last_dt": "2026-11-10"
         },
         {
-          "id": "r92",
+          "id": "r93",
           "ticker": "VUG",
           "name": "VUG ETF",
           "section": "歐美股票",
@@ -57066,13 +57116,13 @@
           "last_dt": "2021-08-17"
         },
         {
-          "id": "r93",
+          "id": "r94",
           "ticker": "IGLN.L",
           "name": "黃金ETF",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": -1,
-          "total_share_pct": -0.19,
+          "total_share_pct": -0.24,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57103,9 +57153,9 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.04,
-            "2026": -0.23
+            "2026": -0.28
           },
-          "xirr": -0.0916,
+          "xirr": -0.0992,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 3,
           "buy_cnt": 3,
@@ -57115,13 +57165,13 @@
           "last_dt": "2026-09-29"
         },
         {
-          "id": "r94",
+          "id": "r95",
           "ticker": "LON:SMH",
           "name": "半導體ETF",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": -1,
-          "total_share_pct": -0.43,
+          "total_share_pct": -0.31,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57150,11 +57200,11 @@
             "2021": 0.0,
             "2022": 0.0,
             "2023": 0.0,
-            "2024": -0.07,
+            "2024": -0.08,
             "2025": 0.0,
-            "2026": -0.35
+            "2026": -0.23
           },
-          "xirr": -0.1925,
+          "xirr": -0.1667,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 10,
           "buy_cnt": 7,
@@ -57164,7 +57214,7 @@
           "last_dt": "2026-12-01"
         },
         {
-          "id": "r95",
+          "id": "r96",
           "ticker": "ETN",
           "name": "Eaton",
           "section": "歐美股票",
@@ -57213,13 +57263,13 @@
           "last_dt": "2025-10-17"
         },
         {
-          "id": "r96",
+          "id": "r97",
           "ticker": "CEG",
           "name": "Constellation",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": -1,
-          "total_share_pct": -0.78,
+          "total_share_pct": -0.66,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57250,9 +57300,9 @@
             "2023": 0.0,
             "2024": 0.02,
             "2025": 0.52,
-            "2026": -1.31
+            "2026": -1.2
           },
-          "xirr": -0.1486,
+          "xirr": -0.1399,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 5,
           "buy_cnt": 4,
@@ -57262,7 +57312,7 @@
           "last_dt": "2026-06-09"
         },
         {
-          "id": "r97",
+          "id": "r98",
           "ticker": "HON",
           "name": "Honeywell",
           "section": "歐美股票",
@@ -57293,8 +57343,8 @@
             "2017": 0.0,
             "2018": 0.0,
             "2019": 0.02,
-            "2020": 0.2,
-            "2021": 0.07,
+            "2020": 0.21,
+            "2021": 0.08,
             "2022": 0.0,
             "2023": 0.0,
             "2024": 0.0,
@@ -57311,13 +57361,13 @@
           "last_dt": "2021-06-16"
         },
         {
-          "id": "r98",
+          "id": "r99",
           "ticker": "PYPL",
           "name": "PayPal",
           "section": "歐美股票",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -2.18,
+          "total_share_pct": -2.2,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57342,12 +57392,12 @@
             "2017": 0.0,
             "2018": 0.0,
             "2019": -0.14,
-            "2020": 1.35,
-            "2021": -0.95,
-            "2022": -2.35,
+            "2020": 1.36,
+            "2021": -0.96,
+            "2022": -2.37,
             "2023": -0.21,
-            "2024": 0.78,
-            "2025": -0.66,
+            "2024": 0.79,
+            "2025": -0.67,
             "2026": 0.0
           },
           "xirr": 0.0,
@@ -57360,7 +57410,7 @@
           "last_dt": "2025-12-11"
         },
         {
-          "id": "r99",
+          "id": "r100",
           "ticker": "SQ",
           "name": "Square",
           "section": "歐美股票",
@@ -57409,13 +57459,13 @@
           "last_dt": "2021-09-14"
         },
         {
-          "id": "r100",
+          "id": "r101",
           "ticker": "COST",
           "name": "Costco",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 7.63,
+          "total_share_pct": 7.32,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57441,30 +57491,30 @@
             "2018": 0.0,
             "2019": 0.0,
             "2020": 0.0,
-            "2021": 0.83,
+            "2021": 0.84,
             "2022": -0.29,
-            "2023": 1.85,
-            "2024": 3.39,
-            "2025": -1.01,
-            "2026": 2.86
+            "2023": 1.87,
+            "2024": 3.43,
+            "2025": -1.03,
+            "2026": 2.5
           },
-          "xirr": 0.2323,
+          "xirr": 0.2297,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 10,
+          "tx_count": 11,
           "buy_cnt": 9,
           "sell_cnt": 0,
-          "div_cnt": 1,
+          "div_cnt": 2,
           "first_dt": "2021-01-14",
-          "last_dt": "2024-03-11"
+          "last_dt": "2026-12-15"
         },
         {
-          "id": "r101",
+          "id": "r102",
           "ticker": "NOC",
           "name": "諾斯洛普",
           "section": "歐美股票",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.9,
+          "total_share_pct": 0.91,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -57484,10 +57534,10 @@
           "year_shares": {
             "2013": 0.0,
             "2014": 0.15,
-            "2015": 0.2,
+            "2015": 0.21,
             "2016": 0.25,
-            "2017": 0.35,
-            "2018": -0.46,
+            "2017": 0.36,
+            "2018": -0.47,
             "2019": 0.41,
             "2020": 0.0,
             "2021": 0.0,
@@ -57507,7 +57557,7 @@
           "last_dt": "2019-05-14"
         },
         {
-          "id": "r102",
+          "id": "r103",
           "ticker": "HII",
           "name": "Huntington",
           "section": "歐美股票",
@@ -57535,7 +57585,7 @@
             "2014": 0.0,
             "2015": 0.0,
             "2016": 0.15,
-            "2017": 0.27,
+            "2017": 0.28,
             "2018": -0.37,
             "2019": 0.18,
             "2020": 0.0,
@@ -57556,13 +57606,13 @@
           "last_dt": "2019-05-14"
         },
         {
-          "id": "r103",
+          "id": "r104",
           "ticker": "ASML",
           "name": "ASML",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 9.21,
+          "total_share_pct": 9.57,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -57587,15 +57637,15 @@
             "2017": 0.0,
             "2018": 0.0,
             "2019": 0.06,
-            "2020": 0.89,
-            "2021": 2.04,
-            "2022": -1.48,
-            "2023": 2.0,
-            "2024": -0.08,
-            "2025": 3.39,
-            "2026": 2.4
+            "2020": 0.9,
+            "2021": 2.06,
+            "2022": -1.5,
+            "2023": 2.02,
+            "2024": -0.09,
+            "2025": 3.43,
+            "2026": 2.69
           },
-          "xirr": 0.2268,
+          "xirr": 0.2303,
           "xirr_src": "流水帳官方XIRR",
           "tx_count": 18,
           "buy_cnt": 10,
@@ -57605,13 +57655,13 @@
           "last_dt": "2026-02-21"
         },
         {
-          "id": "r104",
+          "id": "r105",
           "ticker": "GOOGL",
           "name": "Google",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 0.24,
+          "total_share_pct": 0.04,
           "year_signs": {
             "2013": 0,
             "2014": 1,
@@ -57631,7 +57681,7 @@
           "year_shares": {
             "2013": 0.0,
             "2014": 0.01,
-            "2015": 0.16,
+            "2015": 0.17,
             "2016": 0.02,
             "2017": 0.33,
             "2018": 0.05,
@@ -57642,19 +57692,19 @@
             "2023": 0.0,
             "2024": 0.0,
             "2025": 0.01,
-            "2026": -0.34
+            "2026": -0.54
           },
           "xirr": 0.1712,
           "xirr_src": "流水帳官方XIRR",
-          "tx_count": 17,
+          "tx_count": 18,
           "buy_cnt": 10,
           "sell_cnt": 6,
-          "div_cnt": 1,
+          "div_cnt": 2,
           "first_dt": "2014-10-24",
-          "last_dt": "2026-12-02"
+          "last_dt": "2026-12-15"
         },
         {
-          "id": "r105",
+          "id": "r106",
           "ticker": "CELG",
           "name": "Celgene",
           "section": "歐美股票",
@@ -57703,7 +57753,7 @@
           "last_dt": "2018-02-02"
         },
         {
-          "id": "r106",
+          "id": "r107",
           "ticker": "LMT",
           "name": "洛克希德",
           "section": "歐美股票",
@@ -57752,7 +57802,7 @@
           "last_dt": "2017-11-02"
         },
         {
-          "id": "r107",
+          "id": "r108",
           "ticker": "CRM",
           "name": "Salesforce",
           "section": "歐美股票",
@@ -57801,7 +57851,7 @@
           "last_dt": "2017-10-03"
         },
         {
-          "id": "r108",
+          "id": "r109",
           "ticker": "SBUX",
           "name": "星巴克",
           "section": "歐美股票",
@@ -57850,7 +57900,7 @@
           "last_dt": "2017-09-12"
         },
         {
-          "id": "r109",
+          "id": "r110",
           "ticker": "DIS",
           "name": "迪士尼",
           "section": "歐美股票",
@@ -57899,7 +57949,7 @@
           "last_dt": "2017-08-21"
         },
         {
-          "id": "r110",
+          "id": "r111",
           "ticker": "HD",
           "name": "HD",
           "section": "歐美股票",
@@ -57948,13 +57998,13 @@
           "last_dt": "2017-07-26"
         },
         {
-          "id": "r111",
+          "id": "r112",
           "ticker": "IBB",
           "name": "IBB",
           "section": "歐美股票",
           "status": "已清倉",
           "win_sign": 1,
-          "total_share_pct": 0.62,
+          "total_share_pct": 0.63,
           "year_signs": {
             "2013": 1,
             "2014": 1,
@@ -57973,9 +58023,9 @@
           },
           "year_shares": {
             "2013": 0.15,
-            "2014": 0.5,
-            "2015": 0.29,
-            "2016": -0.54,
+            "2014": 0.51,
+            "2015": 0.3,
+            "2016": -0.55,
             "2017": 0.22,
             "2018": 0.0,
             "2019": 0.0,
@@ -57997,13 +58047,13 @@
           "last_dt": "2017-11-02"
         },
         {
-          "id": "r112",
+          "id": "r113",
           "ticker": "MSFT",
           "name": "微軟",
           "section": "歐美股票",
           "status": "持有中",
           "win_sign": 1,
-          "total_share_pct": 2.14,
+          "total_share_pct": 1.9,
           "year_signs": {
             "2013": 0,
             "2014": 0,
@@ -58032,21 +58082,21 @@
             "2021": 0.0,
             "2022": 0.0,
             "2023": 0.13,
-            "2024": 1.13,
-            "2025": 0.98,
-            "2026": -0.04
+            "2024": 1.14,
+            "2025": 0.99,
+            "2026": -0.31
           },
-          "xirr": 0.0875,
+          "xirr": 0.0769,
           "xirr_src": "現金流重算(修正原表符號衝突)",
-          "tx_count": 20,
+          "tx_count": 22,
           "buy_cnt": 12,
           "sell_cnt": 5,
-          "div_cnt": 3,
+          "div_cnt": 5,
           "first_dt": "2015-12-21",
-          "last_dt": "2026-12-01"
+          "last_dt": "2026-12-15"
         },
         {
-          "id": "r113",
+          "id": "r114",
           "ticker": "BA",
           "name": "波音",
           "section": "歐美股票",
@@ -58095,7 +58145,7 @@
           "last_dt": "2016-06-17"
         },
         {
-          "id": "r114",
+          "id": "r115",
           "ticker": "GILD",
           "name": "Gilead",
           "section": "歐美股票",
@@ -58144,7 +58194,7 @@
           "last_dt": "2016-01-29"
         },
         {
-          "id": "r115",
+          "id": "r116",
           "ticker": "NVDA",
           "name": "Nvidia",
           "section": "歐美股票",
@@ -58173,8 +58223,8 @@
             "2015": 0.0,
             "2016": 0.0,
             "2017": 0.06,
-            "2018": -0.49,
-            "2019": 0.23,
+            "2018": -0.5,
+            "2019": 0.24,
             "2020": 0.0,
             "2021": 0.0,
             "2022": 0.0,
@@ -58193,7 +58243,7 @@
           "last_dt": "2019-05-10"
         },
         {
-          "id": "r116",
+          "id": "r117",
           "ticker": "GD",
           "name": "通用動力",
           "section": "歐美股票",
@@ -58242,7 +58292,7 @@
           "last_dt": "2015-12-29"
         },
         {
-          "id": "r117",
+          "id": "r118",
           "ticker": "XOP",
           "name": "標普油氣ETF",
           "section": "歐美股票",
@@ -58267,7 +58317,7 @@
           },
           "year_shares": {
             "2013": 0.0,
-            "2014": -0.16,
+            "2014": -0.17,
             "2015": -0.02,
             "2016": 0.0,
             "2017": 0.0,
@@ -58291,7 +58341,7 @@
           "last_dt": "2015-07-16"
         },
         {
-          "id": "r118",
+          "id": "r119",
           "ticker": "BAC",
           "name": "美國銀行",
           "section": "歐美股票",
@@ -58320,9 +58370,9 @@
             "2015": 0.0,
             "2016": 0.0,
             "2017": 0.0,
-            "2018": -0.29,
-            "2019": 0.43,
-            "2020": -0.5,
+            "2018": -0.3,
+            "2019": 0.44,
+            "2020": -0.51,
             "2021": 0.0,
             "2022": 0.0,
             "2023": 0.0,
@@ -58340,7 +58390,7 @@
           "last_dt": "2020-07-08"
         },
         {
-          "id": "r119",
+          "id": "r120",
           "ticker": "V",
           "name": "VISA",
           "section": "歐美股票",
@@ -58371,7 +58421,7 @@
             "2017": 0.06,
             "2018": 0.0,
             "2019": 0.17,
-            "2020": 0.06,
+            "2020": 0.07,
             "2021": 0.0,
             "2022": 0.0,
             "2023": 0.0,
@@ -58389,7 +58439,7 @@
           "last_dt": "2020-12-07"
         },
         {
-          "id": "r120",
+          "id": "r121",
           "ticker": "SBAC",
           "name": "SBAC",
           "section": "歐美股票",
@@ -58438,7 +58488,7 @@
           "last_dt": "2015-05-26"
         },
         {
-          "id": "r121",
+          "id": "r122",
           "ticker": "CMG",
           "name": "墨西哥餐",
           "section": "歐美股票",
@@ -58487,7 +58537,7 @@
           "last_dt": "2015-05-22"
         },
         {
-          "id": "r122",
+          "id": "r123",
           "ticker": "RTN",
           "name": "雷神",
           "section": "歐美股票",
@@ -58536,7 +58586,7 @@
           "last_dt": "2015-05-15"
         },
         {
-          "id": "r123",
+          "id": "r124",
           "ticker": "NOK",
           "name": "Nokia",
           "section": "歐美股票",
@@ -58585,7 +58635,7 @@
           "last_dt": "2015-03-17"
         },
         {
-          "id": "r124",
+          "id": "r125",
           "ticker": "XPH",
           "name": "XPH製藥",
           "section": "歐美股票",
@@ -58612,7 +58662,7 @@
             "2013": 0.0,
             "2014": 0.12,
             "2015": 0.02,
-            "2016": -0.43,
+            "2016": -0.44,
             "2017": 0.0,
             "2018": 0.0,
             "2019": 0.0,
@@ -58634,7 +58684,7 @@
           "last_dt": "2016-12-16"
         },
         {
-          "id": "r125",
+          "id": "r126",
           "ticker": "CMCSA",
           "name": "Comcast",
           "section": "歐美股票",
@@ -58683,7 +58733,7 @@
           "last_dt": "2015-02-03"
         },
         {
-          "id": "r126",
+          "id": "r127",
           "ticker": "TSLA",
           "name": "TSLA",
           "section": "歐美股票",
@@ -58732,7 +58782,7 @@
           "last_dt": "2014-07-10"
         },
         {
-          "id": "r127",
+          "id": "r128",
           "ticker": "BEAV",
           "name": "BEAV",
           "section": "歐美股票",
@@ -58781,7 +58831,7 @@
           "last_dt": "2015-04-07"
         },
         {
-          "id": "r128",
+          "id": "r129",
           "ticker": "CTTAY",
           "name": "馬牌輪胎",
           "section": "歐美股票",
@@ -58830,7 +58880,7 @@
           "last_dt": "2014-09-10"
         },
         {
-          "id": "r129",
+          "id": "r130",
           "ticker": "PCLN",
           "name": "PriceLine",
           "section": "歐美股票",
@@ -58879,7 +58929,7 @@
           "last_dt": "2014-09-10"
         },
         {
-          "id": "r130",
+          "id": "r131",
           "ticker": "EWN",
           "name": "荷蘭",
           "section": "歐美股票",
@@ -58928,7 +58978,7 @@
           "last_dt": "2014-09-10"
         },
         {
-          "id": "r131",
+          "id": "r132",
           "ticker": "EWL",
           "name": "瑞士",
           "section": "歐美股票",
@@ -58977,7 +59027,7 @@
           "last_dt": "2014-09-10"
         },
         {
-          "id": "r132",
+          "id": "r133",
           "ticker": "GM",
           "name": "GM",
           "section": "歐美股票",
@@ -59001,7 +59051,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": 0.09,
+            "2013": 0.1,
             "2014": -0.07,
             "2015": 0.0,
             "2016": 0.0,
@@ -59026,7 +59076,7 @@
           "last_dt": "2014-03-28"
         },
         {
-          "id": "r133",
+          "id": "r134",
           "ticker": "BRK.B",
           "name": "波克夏",
           "section": "歐美股票",
@@ -59075,7 +59125,7 @@
           "last_dt": "2014-03-20"
         },
         {
-          "id": "r134",
+          "id": "r135",
           "ticker": "VRX",
           "name": "Valeant",
           "section": "歐美股票",
@@ -59124,7 +59174,7 @@
           "last_dt": "2014-07-10"
         },
         {
-          "id": "r135",
+          "id": "r136",
           "ticker": "WFM",
           "name": "完全食品",
           "section": "歐美股票",
@@ -59173,7 +59223,7 @@
           "last_dt": "2014-02-05"
         },
         {
-          "id": "r136",
+          "id": "r137",
           "ticker": "AGN",
           "name": "Allergan",
           "section": "歐美股票",
@@ -59222,7 +59272,7 @@
           "last_dt": "2017-05-13"
         },
         {
-          "id": "r137",
+          "id": "r138",
           "ticker": "UAA",
           "name": "Under Amour",
           "section": "歐美股票",
@@ -59271,7 +59321,7 @@
           "last_dt": "2017-03-09"
         },
         {
-          "id": "r143",
+          "id": "r144",
           "ticker": "歐小",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59320,7 +59370,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r144",
+          "id": "r145",
           "ticker": "富達北歐",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59369,7 +59419,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r145",
+          "id": "r146",
           "ticker": "富蘭克林坦伯頓全球投資系列亞洲小型企業基金美元A(acc)",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59418,13 +59468,13 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r146",
+          "id": "r147",
           "ticker": "富坦亞洲",
           "name": "海外股票基金",
           "section": "股票型基金",
           "status": "已清倉",
           "win_sign": -1,
-          "total_share_pct": -0.24,
+          "total_share_pct": -0.25,
           "year_signs": {
             "2013": -1,
             "2014": 1,
@@ -59442,7 +59492,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": -0.06,
+            "2013": -0.07,
             "2014": 0.0,
             "2015": -0.18,
             "2016": 0.0,
@@ -59467,7 +59517,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r147",
+          "id": "r148",
           "ticker": "天達能源",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59491,7 +59541,7 @@
             "2026": 0
           },
           "year_shares": {
-            "2013": 0.01,
+            "2013": 0.02,
             "2014": -0.04,
             "2015": -0.03,
             "2016": 0.0,
@@ -59516,7 +59566,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r148",
+          "id": "r149",
           "ticker": "富達歐洲",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59565,7 +59615,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r149",
+          "id": "r150",
           "ticker": "施新興股",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59614,7 +59664,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r150",
+          "id": "r151",
           "ticker": "富蘭克林坦伯頓全球投資系列大中華基金美元A(acc)",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59663,7 +59713,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r151",
+          "id": "r152",
           "ticker": "富達拉丁",
           "name": "海外股票基金",
           "section": "股票型基金",
@@ -59712,7 +59762,7 @@
           "last_dt": "2017-02-23"
         },
         {
-          "id": "r157",
+          "id": "r158",
           "ticker": "富坦全球債",
           "name": "富坦全球債",
           "section": "債券型基金",
@@ -59761,7 +59811,7 @@
           "last_dt": "2014-10-27"
         },
         {
-          "id": "r158",
+          "id": "r159",
           "ticker": "富坦新興債",
           "name": "富坦新興債",
           "section": "債券型基金",
@@ -59810,7 +59860,7 @@
           "last_dt": "2014-10-27"
         },
         {
-          "id": "r159",
+          "id": "r160",
           "ticker": "VNQ",
           "name": "VNQ",
           "section": "債券型基金",
@@ -59859,6 +59909,312 @@
           "last_dt": "2015-07-16"
         }
       ]
+    },
+    "strategy_exposure": {
+      "barbell_pillars": [
+        {
+          "key": "hedge",
+          "label": "左端：防禦與現金流底倉",
+          "short_label": "防禦與現金流底倉",
+          "color": "#0f766e",
+          "weight": 0.270369,
+          "count": 9
+        },
+        {
+          "key": "core",
+          "label": "握把：市場基準錨定",
+          "short_label": "市場基準錨定",
+          "color": "#b8924a",
+          "weight": 0.07372,
+          "count": 1
+        },
+        {
+          "key": "offense",
+          "label": "右端：進攻與高彈性引擎",
+          "short_label": "進攻與高彈性引擎",
+          "color": "#0f2537",
+          "weight": 0.655911,
+          "count": 13
+        }
+      ],
+      "barbell_sleeves": [
+        {
+          "key": "ai_tech",
+          "label": "核心 AI 與科技鏈",
+          "pillar": "offense",
+          "color": "#0f2537",
+          "weight": 0.598703,
+          "count": 9,
+          "holdings": [
+            {
+              "label": "台積電 (2330+TSM)",
+              "weight": 0.271121
+            },
+            {
+              "label": "Amazon (AMZN)",
+              "weight": 0.097024
+            },
+            {
+              "label": "ASML",
+              "weight": 0.083713
+            },
+            {
+              "label": "微軟 (MSFT)",
+              "weight": 0.040153
+            },
+            {
+              "label": "Alphabet (GOOG+GOOGL)",
+              "weight": 0.036889
+            },
+            {
+              "label": "半導體ETF (LON:SMH)",
+              "weight": 0.029187
+            },
+            {
+              "label": "Constellation (CEG)",
+              "weight": 0.023965
+            },
+            {
+              "label": "S&P科技ETF (LON:IUIT)",
+              "weight": 0.010499
+            }
+          ]
+        },
+        {
+          "key": "tollbooth",
+          "label": "輕資產收費站",
+          "pillar": "hedge",
+          "color": "#0f766e",
+          "weight": 0.177559,
+          "count": 5,
+          "holdings": [
+            {
+              "label": "MSCI",
+              "weight": 0.074003
+            },
+            {
+              "label": "萬士達卡 (MA)",
+              "weight": 0.064629
+            },
+            {
+              "label": "港交所 (0388)",
+              "weight": 0.021045
+            },
+            {
+              "label": "標普全球 (SPGI)",
+              "weight": 0.016961
+            },
+            {
+              "label": "Mobility (MBGL)",
+              "weight": 0.000921
+            }
+          ]
+        },
+        {
+          "key": "staples_fin",
+          "label": "必需消費與官股金控",
+          "pillar": "hedge",
+          "color": "#15803d",
+          "weight": 0.075547,
+          "count": 2,
+          "holdings": [
+            {
+              "label": "Costco (COST)",
+              "weight": 0.072984
+            },
+            {
+              "label": "兆豐金 (2886)",
+              "weight": 0.002563
+            }
+          ]
+        },
+        {
+          "key": "benchmark_core",
+          "label": "市場基準錨定",
+          "pillar": "core",
+          "color": "#b8924a",
+          "weight": 0.07372,
+          "count": 1,
+          "holdings": [
+            {
+              "label": "台灣50 (0050)",
+              "weight": 0.07372
+            }
+          ]
+        },
+        {
+          "key": "asia_satellite",
+          "label": "亞洲／新興衛星部位",
+          "pillar": "offense",
+          "color": "#1d4ed8",
+          "weight": 0.057208,
+          "count": 4,
+          "holdings": [
+            {
+              "label": "騰訊 (0700+TCEHY)",
+              "weight": 0.037819
+            },
+            {
+              "label": "SONY",
+              "weight": 0.013865
+            },
+            {
+              "label": "安踏 (2020)",
+              "weight": 0.003749
+            },
+            {
+              "label": "GRAB",
+              "weight": 0.001775
+            }
+          ]
+        },
+        {
+          "key": "gold_cash",
+          "label": "黃金與三幣別現金",
+          "pillar": "hedge",
+          "color": "#d97706",
+          "weight": 0.017263,
+          "count": 2,
+          "holdings": [
+            {
+              "label": "黃金ETF (IGLN.L)",
+              "weight": 0.012653
+            },
+            {
+              "label": "三幣別現金",
+              "weight": 0.00461
+            }
+          ]
+        }
+      ],
+      "value_chain": {
+        "total_weight": 0.636522,
+        "stages": [
+          {
+            "key": "upstream",
+            "label": "最上游（設備與電力瓶頸）",
+            "short_label": "最上游：設備與電力",
+            "color": "#b8924a",
+            "weight": 0.107678,
+            "chain_share": 0.169166,
+            "count": 2
+          },
+          {
+            "key": "midstream",
+            "label": "中游（晶圓代工與關鍵晶片）",
+            "short_label": "中游：代工與晶片",
+            "color": "#0f2537",
+            "weight": 0.30646,
+            "chain_share": 0.48146,
+            "count": 3
+          },
+          {
+            "key": "downstream",
+            "label": "下游（雲端平台與終端應用）",
+            "short_label": "下游：雲端與應用",
+            "color": "#1d4ed8",
+            "weight": 0.222384,
+            "chain_share": 0.349374,
+            "count": 5
+          }
+        ],
+        "holdings": [
+          {
+            "label": "台積電 (2330+TSM)",
+            "stage": "midstream",
+            "stage_label": "中游（晶圓代工與關鍵晶片）",
+            "color": "#0f2537",
+            "weight": 0.271121,
+            "chain_share": 0.425941
+          },
+          {
+            "label": "Amazon (AMZN)",
+            "stage": "downstream",
+            "stage_label": "下游（雲端平台與終端應用）",
+            "color": "#1d4ed8",
+            "weight": 0.097024,
+            "chain_share": 0.152428
+          },
+          {
+            "label": "ASML",
+            "stage": "upstream",
+            "stage_label": "最上游（設備與電力瓶頸）",
+            "color": "#b8924a",
+            "weight": 0.083713,
+            "chain_share": 0.131516
+          },
+          {
+            "label": "微軟 (MSFT)",
+            "stage": "downstream",
+            "stage_label": "下游（雲端平台與終端應用）",
+            "color": "#1d4ed8",
+            "weight": 0.040153,
+            "chain_share": 0.063082
+          },
+          {
+            "label": "騰訊 (0700+TCEHY)",
+            "stage": "downstream",
+            "stage_label": "下游（雲端平台與終端應用）",
+            "color": "#1d4ed8",
+            "weight": 0.037819,
+            "chain_share": 0.059415
+          },
+          {
+            "label": "Alphabet (GOOG+GOOGL)",
+            "stage": "downstream",
+            "stage_label": "下游（雲端平台與終端應用）",
+            "color": "#1d4ed8",
+            "weight": 0.036889,
+            "chain_share": 0.057954
+          },
+          {
+            "label": "半導體ETF (LON:SMH)",
+            "stage": "midstream",
+            "stage_label": "中游（晶圓代工與關鍵晶片）",
+            "color": "#0f2537",
+            "weight": 0.029187,
+            "chain_share": 0.045854
+          },
+          {
+            "label": "Constellation (CEG)",
+            "stage": "upstream",
+            "stage_label": "最上游（設備與電力瓶頸）",
+            "color": "#b8924a",
+            "weight": 0.023965,
+            "chain_share": 0.03765
+          },
+          {
+            "label": "S&P科技ETF (LON:IUIT)",
+            "stage": "downstream",
+            "stage_label": "下游（雲端平台與終端應用）",
+            "color": "#1d4ed8",
+            "weight": 0.010499,
+            "chain_share": 0.016494
+          },
+          {
+            "label": "博通 (AVGO)",
+            "stage": "midstream",
+            "stage_label": "中游（晶圓代工與關鍵晶片）",
+            "color": "#0f2537",
+            "weight": 0.006152,
+            "chain_share": 0.009665
+          }
+        ],
+        "currency_mix": [
+          {
+            "currency": "USD",
+            "weight": 0.612316
+          },
+          {
+            "currency": "TWD",
+            "weight": 0.332647
+          },
+          {
+            "currency": "HKD",
+            "weight": 0.055037
+          }
+        ]
+      }
     },
     "live_quote": null
   },
