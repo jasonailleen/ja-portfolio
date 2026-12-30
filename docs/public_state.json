@@ -51593,7 +51593,7 @@
         "upl_pct": 3.9144,
         "live_price": 2175.0,
         "live_fx": 1.0,
-        "live_weight": 0.259496
+        "live_weight": 0.259556
       },
       {
         "symbol": "AMZN",
@@ -51609,8 +51609,8 @@
         "last_fx": 33.02,
         "upl_pct": 3.1743,
         "live_price": 273.99,
-        "live_fx": 33.067,
-        "live_weight": 0.096287
+        "live_fx": 33.063,
+        "live_weight": 0.096297
       },
       {
         "symbol": "ASML",
@@ -51626,8 +51626,8 @@
         "last_fx": 33.02,
         "upl_pct": 2.7566,
         "live_price": 1375.28,
-        "live_fx": 33.067,
-        "live_weight": 0.083473
+        "live_fx": 33.063,
+        "live_weight": 0.083482
       },
       {
         "symbol": "0050",
@@ -51644,7 +51644,7 @@
         "upl_pct": 1.4065,
         "live_price": 91.5,
         "live_fx": 1.0,
-        "live_weight": 0.074737
+        "live_weight": 0.074755
       },
       {
         "symbol": "MSCI",
@@ -51660,8 +51660,8 @@
         "last_fx": 33.02,
         "upl_pct": 4.272,
         "live_price": 653.53,
-        "live_fx": 33.067,
-        "live_weight": 0.074374
+        "live_fx": 33.063,
+        "live_weight": 0.074382
       },
       {
         "symbol": "COST",
@@ -51677,8 +51677,8 @@
         "last_fx": 33.02,
         "upl_pct": 1.5359,
         "live_price": 1056.83,
-        "live_fx": 33.067,
-        "live_weight": 0.072939
+        "live_fx": 33.063,
+        "live_weight": 0.072947
       },
       {
         "symbol": "MA",
@@ -51694,8 +51694,8 @@
         "last_fx": 33.02,
         "upl_pct": 2.8939,
         "live_price": 683.18,
-        "live_fx": 33.067,
-        "live_weight": 0.064894
+        "live_fx": 33.063,
+        "live_weight": 0.064901
       },
       {
         "symbol": "MSFT",
@@ -51711,8 +51711,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.4162,
         "live_price": 461.84,
-        "live_fx": 33.067,
-        "live_weight": 0.039879
+        "live_fx": 33.063,
+        "live_weight": 0.039884
       },
       {
         "symbol": "GOOGL",
@@ -51728,8 +51728,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.0063,
         "live_price": 285.55,
-        "live_fx": 33.067,
-        "live_weight": 0.03602
+        "live_fx": 33.063,
+        "live_weight": 0.036024
       },
       {
         "symbol": "LON:SMH",
@@ -51744,9 +51744,9 @@
         "last_price": 86.34,
         "last_fx": 33.02,
         "upl_pct": -0.0998,
-        "live_price": 85.06,
-        "live_fx": 33.067,
-        "live_weight": 0.028937
+        "live_price": 85.04,
+        "live_fx": 33.063,
+        "live_weight": 0.028933
       },
       {
         "symbol": "0700",
@@ -51761,9 +51761,9 @@
         "last_price": 348.2,
         "last_fx": 4.215,
         "upl_pct": -0.1703,
-        "live_price": 354.4,
-        "live_fx": 4.2227,
-        "live_weight": 0.027469
+        "live_price": 352.8,
+        "live_fx": 4.2222,
+        "live_weight": 0.027348
       },
       {
         "symbol": "CEG",
@@ -51779,8 +51779,8 @@
         "last_fx": 33.02,
         "upl_pct": -0.0487,
         "live_price": 278.82,
-        "live_fx": 33.067,
-        "live_weight": 0.023479
+        "live_fx": 33.063,
+        "live_weight": 0.023482
       },
       {
         "symbol": "0388",
@@ -51795,9 +51795,9 @@
         "last_price": 357.4,
         "last_fx": 4.215,
         "upl_pct": -0.0801,
-        "live_price": 359.0,
-        "live_fx": 4.2227,
-        "live_weight": 0.020869
+        "live_price": 358.6,
+        "live_fx": 4.2222,
+        "live_weight": 0.020848
       },
       {
         "symbol": "SPGI",
@@ -51813,8 +51813,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.0026,
         "live_price": 471.05,
-        "live_fx": 33.067,
-        "live_weight": 0.016868
+        "live_fx": 33.063,
+        "live_weight": 0.01687
       },
       {
         "symbol": "TSM",
@@ -51830,8 +51830,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.5121,
         "live_price": 342.59,
-        "live_fx": 33.067,
-        "live_weight": 0.014867
+        "live_fx": 33.063,
+        "live_weight": 0.014869
       },
       {
         "symbol": "SONY",
@@ -51847,8 +51847,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.1292,
         "live_price": 26.4,
-        "live_fx": 33.067,
-        "live_weight": 0.013732
+        "live_fx": 33.063,
+        "live_weight": 0.013734
       },
       {
         "symbol": "IGLN.L",
@@ -51863,9 +51863,9 @@
         "last_price": 70.5475,
         "last_fx": 33.02,
         "upl_pct": -0.1054,
-        "live_price": 68.9675,
-        "live_fx": 33.067,
-        "live_weight": 0.012411
+        "live_price": 68.9525,
+        "live_fx": 33.063,
+        "live_weight": 0.01241
       },
       {
         "symbol": "LON:IUIT",
@@ -51880,9 +51880,9 @@
         "last_price": 45.96,
         "last_fx": 33.02,
         "upl_pct": -0.0801,
-        "live_price": 45.84,
-        "live_fx": 33.067,
-        "live_weight": 0.010503
+        "live_price": 45.86,
+        "live_fx": 33.063,
+        "live_weight": 0.010509
       },
       {
         "symbol": "TCEHY",
@@ -51898,8 +51898,8 @@
         "last_fx": 33.02,
         "upl_pct": -0.4127,
         "live_price": 43.95,
-        "live_fx": 33.067,
-        "live_weight": 0.00923
+        "live_fx": 33.063,
+        "live_weight": 0.009231
       },
       {
         "symbol": "AVGO",
@@ -51915,8 +51915,8 @@
         "last_fx": 33.02,
         "upl_pct": 0.2488,
         "live_price": 397.98,
-        "live_fx": 33.067,
-        "live_weight": 0.006063
+        "live_fx": 33.063,
+        "live_weight": 0.006064
       },
       {
         "symbol": "2020",
@@ -51931,9 +51931,9 @@
         "last_price": 78.6,
         "last_fx": 4.215,
         "upl_pct": 0.015,
-        "live_price": 79.2,
-        "live_fx": 4.2227,
-        "live_weight": 0.003683
+        "live_price": 79.15,
+        "live_fx": 4.2222,
+        "live_weight": 0.003681
       },
       {
         "symbol": "2886",
@@ -51950,7 +51950,7 @@
         "upl_pct": 0.1654,
         "live_price": 43.15,
         "live_fx": 1.0,
-        "live_weight": 0.002561
+        "live_weight": 0.002562
       },
       {
         "symbol": "GRAB",
@@ -51966,7 +51966,7 @@
         "last_fx": 33.02,
         "upl_pct": -0.4028,
         "live_price": 2.67,
-        "live_fx": 33.067,
+        "live_fx": 33.063,
         "live_weight": 0.00175
       },
       {
@@ -51983,7 +51983,7 @@
         "last_fx": 33.02,
         "upl_pct": 0.4033,
         "live_price": 25.14,
-        "live_fx": 33.067,
+        "live_fx": 33.063,
         "live_weight": 0.0009
       }
     ],
@@ -51993,7 +51993,7 @@
         "norm_units": 0.0021465535,
         "weight": 0.002118,
         "last_fx": 4.215,
-        "live_fx": 4.2227,
+        "live_fx": 4.2222,
         "live_weight": 0.002115
       },
       {
@@ -52009,7 +52009,7 @@
         "norm_units": 0.0002445552,
         "weight": 0.001891,
         "last_fx": 33.02,
-        "live_fx": 33.067,
+        "live_fx": 33.063,
         "live_weight": 0.001887
       }
     ],
@@ -60326,10 +60326,10 @@
     },
     "live_quote": {
       "as_of_date": "2026-12-30",
-      "updated_at": "2026-12-30 15:29:54 CST",
-      "live_nav": 4.2859,
-      "live_index": 428.5948,
-      "usd_fx": 33.067,
+      "updated_at": "2026-12-30 17:06:20 CST",
+      "live_nav": 4.2849,
+      "live_index": 428.4943,
+      "usd_fx": 33.063,
       "usd_fx_source": "YahooFX",
       "quoted_ok": 24,
       "total_holdings": 24,
@@ -60338,17 +60338,17 @@
         "daily": {
           "base_date": "2026-12-29",
           "base_nav": 427.1012,
-          "return_pct": 0.003497
+          "return_pct": 0.003262
         },
         "mtd": {
           "base_date": "2026-11-30",
           "base_nav": 428.6218,
-          "return_pct": -6.3e-05
+          "return_pct": -0.000298
         },
         "ytd": {
           "base_date": "2025-12-31",
           "base_nav": 360.2143,
-          "return_pct": 0.189833
+          "return_pct": 0.189554
         }
       }
     }
@@ -60375,7 +60375,7 @@
           "last_fx": 1.0,
           "live_price": 91.5,
           "live_fx": 1.0,
-          "live_weight": 0.633141
+          "live_weight": 0.633169
         },
         {
           "symbol": "VGT",
@@ -60389,8 +60389,8 @@
           "last_price": 108.72000122070312,
           "last_fx": 33.00299835205078,
           "live_price": 108.15,
-          "live_fx": 33.067,
-          "live_weight": 0.304376
+          "live_fx": 33.063,
+          "live_weight": 0.304352
         },
         {
           "symbol": "SMH",
@@ -60404,8 +60404,8 @@
           "last_price": 451.8800048828125,
           "last_fx": 33.00299835205078,
           "live_price": 444.03,
-          "live_fx": 33.067,
-          "live_weight": 0.062484
+          "live_fx": 33.063,
+          "live_weight": 0.062479
         }
       ],
       "unit_cash": [
@@ -60422,7 +60422,7 @@
           "norm_units": 0.0,
           "weight": 0.0,
           "last_fx": 33.00299835205078,
-          "live_fx": 33.067,
+          "live_fx": 33.063,
           "live_weight": 0.0
         }
       ],
@@ -69371,9 +69371,9 @@
       },
       "live_quote": {
         "as_of_date": "2026-12-30",
-        "updated_at": "2026-12-30 15:29:54 CST",
-        "live_nav": 165.8319,
-        "usd_fx": 33.067,
+        "updated_at": "2026-12-30 17:06:20 CST",
+        "live_nav": 165.8246,
+        "usd_fx": 33.063,
         "usd_fx_source": "YahooFX",
         "quoted_ok": 3,
         "total_holdings": 3,
@@ -69382,17 +69382,17 @@
           "daily": {
             "base_date": "2026-12-29",
             "base_nav": 165.3593,
-            "return_pct": 0.002858
+            "return_pct": 0.002814
           },
           "mtd": {
             "base_date": "2026-11-30",
             "base_nav": 170.7359,
-            "return_pct": -0.028723
+            "return_pct": -0.028766
           },
           "ytd": {
             "base_date": "2025-12-31",
             "base_nav": 123.7996,
-            "return_pct": 0.339519
+            "return_pct": 0.33946
           }
         }
       }
@@ -69418,7 +69418,7 @@
           "last_fx": 1.0,
           "live_price": 91.5,
           "live_fx": 1.0,
-          "live_weight": 0.576764
+          "live_weight": 0.576793
         },
         {
           "symbol": "VUG",
@@ -69432,8 +69432,8 @@
           "last_price": 83.27999877929688,
           "last_fx": 33.00299835205078,
           "live_price": 82.82,
-          "live_fx": 33.067,
-          "live_weight": 0.239067
+          "live_fx": 33.063,
+          "live_weight": 0.23905
         },
         {
           "symbol": "VGT",
@@ -69447,8 +69447,8 @@
           "last_price": 108.72000122070312,
           "last_fx": 33.00299835205078,
           "live_price": 108.15,
-          "live_fx": 33.067,
-          "live_weight": 0.104061
+          "live_fx": 33.063,
+          "live_weight": 0.104054
         },
         {
           "symbol": "SMH",
@@ -69462,8 +69462,8 @@
           "last_price": 451.8800048828125,
           "last_fx": 33.00299835205078,
           "live_price": 444.03,
-          "live_fx": 33.067,
-          "live_weight": 0.080108
+          "live_fx": 33.063,
+          "live_weight": 0.080103
         }
       ],
       "unit_cash": [
@@ -69480,7 +69480,7 @@
           "norm_units": 0.0,
           "weight": 0.0,
           "last_fx": 33.00299835205078,
-          "live_fx": 33.067,
+          "live_fx": 33.063,
           "live_weight": 0.0
         }
       ],
@@ -81564,9 +81564,9 @@
       },
       "live_quote": {
         "as_of_date": "2026-12-30",
-        "updated_at": "2026-12-30 15:29:54 CST",
-        "live_nav": 238.2856,
-        "usd_fx": 33.067,
+        "updated_at": "2026-12-30 17:06:20 CST",
+        "live_nav": 238.2734,
+        "usd_fx": 33.063,
         "usd_fx_source": "YahooFX",
         "quoted_ok": 4,
         "total_holdings": 4,
@@ -81575,21 +81575,21 @@
           "daily": {
             "base_date": "2026-12-29",
             "base_nav": 237.822,
-            "return_pct": 0.001949
+            "return_pct": 0.001898
           },
           "mtd": {
             "base_date": "2026-11-30",
             "base_nav": 241.6685,
-            "return_pct": -0.013998
+            "return_pct": -0.014049
           },
           "ytd": {
             "base_date": "2025-12-31",
             "base_nav": 189.4078,
-            "return_pct": 0.258055
+            "return_pct": 0.257991
           }
         }
       }
     }
   },
-  "cloud_last_updated": "2026-12-30 15:29:54 CST"
+  "cloud_last_updated": "2026-12-30 17:06:20 CST"
 }
