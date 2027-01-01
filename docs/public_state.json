@@ -60564,7 +60564,7 @@
     },
     "live_quote": {
       "as_of_date": "2027-01-01",
-      "updated_at": "2027-01-01 15:33:04 CST",
+      "updated_at": "2027-01-01 17:05:13 CST",
       "live_nav": 4.2366,
       "live_index": 423.6668,
       "usd_fx": 33.114,
@@ -69624,7 +69624,7 @@
       },
       "live_quote": {
         "as_of_date": "2027-01-01",
-        "updated_at": "2027-01-01 15:33:04 CST",
+        "updated_at": "2027-01-01 17:05:13 CST",
         "live_nav": 163.9542,
         "usd_fx": 33.114,
         "usd_fx_source": "YahooFX",
@@ -81832,7 +81832,7 @@
       },
       "live_quote": {
         "as_of_date": "2027-01-01",
-        "updated_at": "2027-01-01 15:33:04 CST",
+        "updated_at": "2027-01-01 17:05:13 CST",
         "live_nav": 235.4439,
         "usd_fx": 33.114,
         "usd_fx_source": "YahooFX",
@@ -81859,5 +81859,5 @@
       }
     }
   },
-  "cloud_last_updated": "2027-01-01 15:33:04 CST"
+  "cloud_last_updated": "2027-01-01 17:05:13 CST"
 }
